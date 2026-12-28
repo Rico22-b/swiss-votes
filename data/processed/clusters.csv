@@ -1,0 +1,2079 @@
+bfs_number,municipality,canton,language_region,urban_rural,cluster_k2,cluster_k4,cluster_k4_name
+1,Aeugst am Albis,Zürich,German,Rural,1,1,High support
+2,Affoltern am Albis,Zürich,German,Urban,1,1,High support
+3,Bonstetten,Zürich,German,Intermediate,1,1,High support
+4,Hausen am Albis,Zürich,German,Intermediate,1,1,High support
+5,Hedingen,Zürich,German,Urban,1,1,High support
+6,Kappel am Albis,Zürich,German,Rural,2,3,Medium support
+7,Knonau,Zürich,German,Intermediate,1,1,High support
+8,Maschwanden,Zürich,German,Rural,1,2,Mixed support
+9,Mettmenstetten,Zürich,German,Intermediate,1,1,High support
+10,Obfelden,Zürich,German,Intermediate,1,3,Medium support
+11,Ottenbach,Zürich,German,Intermediate,1,3,Medium support
+12,Rifferswil,Zürich,German,Rural,1,1,High support
+13,Stallikon,Zürich,German,Intermediate,1,1,High support
+14,Wettswil am Albis,Zürich,German,Intermediate,1,3,Medium support
+22,Benken (ZH),Zürich,German,Rural,2,4,Low support
+23,Berg am Irchel,Zürich,German,Intermediate,2,3,Medium support
+24,Buch am Irchel,Zürich,German,Rural,2,3,Medium support
+25,Dachsen,Zürich,German,Intermediate,1,1,High support
+26,Dorf,Zürich,German,Rural,2,4,Low support
+27,Feuerthalen,Zürich,German,Urban,1,1,High support
+28,Flaach,Zürich,German,Intermediate,2,3,Medium support
+29,Flurlingen,Zürich,German,Urban,1,1,High support
+31,Henggart,Zürich,German,Intermediate,2,3,Medium support
+33,Kleinandelfingen,Zürich,German,Intermediate,2,3,Medium support
+34,Laufen-Uhwiesen,Zürich,German,Intermediate,1,3,Medium support
+35,Marthalen,Zürich,German,Intermediate,2,3,Medium support
+37,Ossingen,Zürich,German,Rural,1,3,Medium support
+38,Rheinau,Zürich,German,Rural,1,1,High support
+39,Thalheim an der Thur,Zürich,German,Rural,2,3,Medium support
+40,Trüllikon,Zürich,German,Rural,2,3,Medium support
+41,Truttikon,Zürich,German,Rural,2,3,Medium support
+43,Volken,Zürich,German,Intermediate,2,3,Medium support
+51,Bachenbülach,Zürich,German,Urban,1,3,Medium support
+52,Bassersdorf,Zürich,German,Urban,1,3,Medium support
+53,Bülach,Zürich,German,Urban,1,1,High support
+54,Dietlikon,Zürich,German,Urban,1,1,High support
+55,Eglisau,Zürich,German,Intermediate,1,1,High support
+56,Embrach,Zürich,German,Urban,2,3,Medium support
+57,Freienstein-Teufen,Zürich,German,Urban,1,3,Medium support
+58,Glattfelden,Zürich,German,Intermediate,2,3,Medium support
+59,Hochfelden,Zürich,German,Intermediate,2,3,Medium support
+60,Höri,Zürich,German,Urban,2,4,Low support
+61,Hüntwangen,Zürich,German,Rural,1,3,Medium support
+62,Kloten,Zürich,German,Urban,1,3,Medium support
+63,Lufingen,Zürich,German,Intermediate,2,3,Medium support
+64,Nürensdorf,Zürich,German,Intermediate,2,3,Medium support
+65,Oberembrach,Zürich,German,Rural,2,4,Low support
+66,Opfikon,Zürich,German,Urban,1,1,High support
+67,Rafz,Zürich,German,Intermediate,1,3,Medium support
+68,Rorbas,Zürich,German,Urban,1,3,Medium support
+69,Wallisellen,Zürich,German,Urban,1,1,High support
+70,Wasterkingen,Zürich,German,Rural,2,3,Medium support
+71,Wil (ZH),Zürich,German,Rural,2,3,Medium support
+72,Winkel,Zürich,German,Urban,2,3,Medium support
+81,Bachs,Zürich,German,Rural,2,3,Medium support
+82,Boppelsen,Zürich,German,Rural,2,3,Medium support
+83,Buchs (ZH),Zürich,German,Urban,2,3,Medium support
+84,Dällikon,Zürich,German,Urban,2,3,Medium support
+85,Dänikon,Zürich,German,Intermediate,1,3,Medium support
+86,Dielsdorf,Zürich,German,Intermediate,1,3,Medium support
+87,Hüttikon,Zürich,German,Intermediate,2,3,Medium support
+88,Neerach,Zürich,German,Intermediate,2,3,Medium support
+89,Niederglatt,Zürich,German,Urban,2,3,Medium support
+90,Niederhasli,Zürich,German,Urban,2,3,Medium support
+91,Niederweningen,Zürich,German,Intermediate,1,1,High support
+92,Oberglatt,Zürich,German,Urban,2,3,Medium support
+93,Oberweningen,Zürich,German,Intermediate,2,3,Medium support
+94,Otelfingen,Zürich,German,Intermediate,1,3,Medium support
+95,Regensberg,Zürich,German,Intermediate,1,1,High support
+96,Regensdorf,Zürich,German,Urban,1,3,Medium support
+97,Rümlang,Zürich,German,Intermediate,2,3,Medium support
+98,Schleinikon,Zürich,German,Intermediate,2,3,Medium support
+99,Schöfflisdorf,Zürich,German,Intermediate,2,3,Medium support
+100,Stadel,Zürich,German,Intermediate,2,3,Medium support
+101,Steinmaur,Zürich,German,Intermediate,2,3,Medium support
+102,Weiach,Zürich,German,Intermediate,2,3,Medium support
+111,Bäretswil,Zürich,German,Intermediate,2,3,Medium support
+112,Bubikon,Zürich,German,Intermediate,1,1,High support
+113,Dürnten,Zürich,German,Urban,1,3,Medium support
+114,Fischenthal,Zürich,German,Rural,2,4,Low support
+115,Gossau (ZH),Zürich,German,Intermediate,2,3,Medium support
+116,Grüningen,Zürich,German,Intermediate,2,3,Medium support
+117,Hinwil,Zürich,German,Intermediate,2,3,Medium support
+118,Rüti (ZH),Zürich,German,Urban,1,1,High support
+119,Seegräben,Zürich,German,Intermediate,1,1,High support
+120,Wald (ZH),Zürich,German,Intermediate,1,1,High support
+121,Wetzikon (ZH),Zürich,German,Urban,1,1,High support
+131,Adliswil,Zürich,German,Urban,1,1,High support
+135,Kilchberg (ZH),Zürich,German,Urban,1,1,High support
+136,Langnau am Albis,Zürich,German,Urban,1,1,High support
+137,Oberrieden,Zürich,German,Urban,1,1,High support
+138,Richterswil,Zürich,German,Urban,1,1,High support
+139,Rüschlikon,Zürich,German,Urban,1,3,Medium support
+141,Thalwil,Zürich,German,Urban,1,1,High support
+151,Erlenbach (ZH),Zürich,German,Urban,1,3,Medium support
+152,Herrliberg,Zürich,German,Urban,2,3,Medium support
+153,Hombrechtikon,Zürich,German,Intermediate,1,3,Medium support
+154,Küsnacht (ZH),Zürich,German,Urban,1,3,Medium support
+155,Männedorf,Zürich,German,Urban,1,1,High support
+156,Meilen,Zürich,German,Urban,1,1,High support
+157,Oetwil am See,Zürich,German,Intermediate,2,3,Medium support
+158,Stäfa,Zürich,German,Urban,1,1,High support
+159,Uetikon am See,Zürich,German,Urban,1,1,High support
+160,Zumikon,Zürich,German,Urban,1,3,Medium support
+161,Zollikon,Zürich,German,Urban,1,1,High support
+172,Fehraltorf,Zürich,German,Intermediate,1,3,Medium support
+173,Hittnau,Zürich,German,Intermediate,1,3,Medium support
+176,Lindau,Zürich,German,Intermediate,2,3,Medium support
+177,Pfäffikon,Zürich,German,Urban,1,1,High support
+178,Russikon,Zürich,German,Intermediate,2,3,Medium support
+180,Weisslingen,Zürich,German,Intermediate,2,3,Medium support
+181,Wila,Zürich,German,Intermediate,2,3,Medium support
+182,Wildberg,Zürich,German,Rural,2,3,Medium support
+191,Dübendorf,Zürich,German,Urban,1,1,High support
+192,Egg,Zürich,German,Intermediate,1,1,High support
+193,Fällanden,Zürich,German,Urban,1,1,High support
+194,Greifensee,Zürich,German,Urban,1,1,High support
+195,Maur,Zürich,German,Intermediate,1,3,Medium support
+196,Mönchaltorf,Zürich,German,Intermediate,1,1,High support
+197,Schwerzenbach,Zürich,German,Urban,1,1,High support
+198,Uster,Zürich,German,Urban,1,1,High support
+199,Volketswil,Zürich,German,Urban,2,3,Medium support
+200,Wangen-Brüttisellen,Zürich,German,Urban,1,3,Medium support
+211,Altikon,Zürich,German,Rural,2,4,Low support
+213,Brütten,Zürich,German,Intermediate,2,3,Medium support
+214,Dägerlen,Zürich,German,Rural,1,3,Medium support
+215,Dättlikon,Zürich,German,Rural,1,3,Medium support
+216,Dinhard,Zürich,German,Rural,2,3,Medium support
+218,Ellikon an der Thur,Zürich,German,Rural,2,3,Medium support
+219,Elsau,Zürich,German,Urban,1,1,High support
+220,Hagenbuch,Zürich,German,Rural,2,4,Low support
+221,Hettlingen,Zürich,German,Intermediate,1,3,Medium support
+223,Neftenbach,Zürich,German,Urban,2,3,Medium support
+224,Pfungen,Zürich,German,Intermediate,1,3,Medium support
+225,Rickenbach (ZH),Zürich,German,Intermediate,1,3,Medium support
+226,Schlatt (ZH),Zürich,German,Rural,2,3,Medium support
+227,Seuzach,Zürich,German,Intermediate,2,3,Medium support
+228,Turbenthal,Zürich,German,Intermediate,2,3,Medium support
+230,Winterthur,Zürich,German,Urban,1,1,High support
+231,Zell (ZH),Zürich,German,Intermediate,1,3,Medium support
+241,Aesch (ZH),Zürich,German,Rural,2,3,Medium support
+242,Birmensdorf (ZH),Zürich,German,Intermediate,1,1,High support
+243,Dietikon,Zürich,German,Urban,1,1,High support
+244,Geroldswil,Zürich,German,Urban,2,3,Medium support
+245,Oberengstringen,Zürich,German,Urban,1,1,High support
+246,Oetwil an der Limmat,Zürich,German,Urban,2,3,Medium support
+247,Schlieren,Zürich,German,Urban,1,1,High support
+248,Uitikon,Zürich,German,Intermediate,2,3,Medium support
+249,Unterengstringen,Zürich,German,Urban,2,3,Medium support
+250,Urdorf,Zürich,German,Urban,1,3,Medium support
+251,Weiningen (ZH),Zürich,German,Urban,1,3,Medium support
+261,Zürich,Zürich,German,Urban,1,1,High support
+292,Stammheim,Zürich,German,Rural,2,3,Medium support
+293,Wädenswil,Zürich,German,Urban,1,1,High support
+294,Elgg,Zürich,German,Intermediate,1,3,Medium support
+295,Horgen,Zürich,German,Urban,1,1,High support
+296,Illnau-Effretikon,Zürich,German,Urban,1,1,High support
+297,Bauma,Zürich,German,Intermediate,2,3,Medium support
+298,Wiesendangen,Zürich,German,Intermediate,1,3,Medium support
+301,Aarberg,Bern / Berne,German,Intermediate,1,3,Medium support
+302,Bargen (BE),Bern / Berne,German,Intermediate,2,4,Low support
+303,Grossaffoltern,Bern / Berne,German,Intermediate,1,3,Medium support
+304,Kallnach,Bern / Berne,German,Rural,2,3,Medium support
+305,Kappelen,Bern / Berne,German,Intermediate,2,3,Medium support
+306,Lyss,Bern / Berne,German,Urban,1,3,Medium support
+307,Meikirch,Bern / Berne,German,Rural,1,1,High support
+309,Radelfingen,Bern / Berne,German,Rural,1,3,Medium support
+310,Rapperswil (BE),Bern / Berne,German,Rural,2,3,Medium support
+311,Schüpfen,Bern / Berne,German,Intermediate,1,1,High support
+312,Seedorf (BE),Bern / Berne,German,Rural,2,3,Medium support
+321,Aarwangen,Bern / Berne,German,Rural,2,3,Medium support
+322,Auswil,Bern / Berne,German,Rural,2,4,Low support
+323,Bannwil,Bern / Berne,German,Rural,2,3,Medium support
+324,Bleienbach,Bern / Berne,German,Rural,2,4,Low support
+325,Busswil bei Melchnau,Bern / Berne,German,Rural,2,3,Medium support
+326,Gondiswil,Bern / Berne,German,Rural,2,4,Low support
+329,Langenthal,Bern / Berne,German,Urban,1,1,High support
+331,Lotzwil,Bern / Berne,German,Urban,2,3,Medium support
+332,Madiswil,Bern / Berne,German,Rural,2,4,Low support
+333,Melchnau,Bern / Berne,German,Rural,2,3,Medium support
+335,Oeschenbach,Bern / Berne,German,Rural,2,4,Low support
+336,Reisiswil,Bern / Berne,German,Rural,2,4,Low support
+337,Roggwil (BE),Bern / Berne,German,Rural,2,3,Medium support
+338,Rohrbach,Bern / Berne,German,Rural,2,4,Low support
+339,Rohrbachgraben,Bern / Berne,German,Rural,2,4,Low support
+340,Rütschelen,Bern / Berne,German,Rural,2,3,Medium support
+341,Schwarzhäusern,Bern / Berne,German,Rural,2,4,Low support
+342,Thunstetten,Bern / Berne,German,Rural,2,3,Medium support
+344,Ursenbach,Bern / Berne,German,Rural,2,4,Low support
+345,Wynau,Bern / Berne,German,Rural,2,3,Medium support
+351,Bern,Bern / Berne,German,Urban,1,1,High support
+352,Bolligen,Bern / Berne,German,Urban,1,1,High support
+353,Bremgarten bei Bern,Bern / Berne,German,Urban,1,1,High support
+354,Kirchlindach,Bern / Berne,German,Intermediate,1,1,High support
+355,Köniz,Bern / Berne,German,Urban,1,1,High support
+356,Muri bei Bern,Bern / Berne,German,Urban,1,1,High support
+357,Oberbalm,Bern / Berne,German,Rural,2,4,Low support
+358,Stettlen,Bern / Berne,German,Urban,1,1,High support
+359,Vechigen,Bern / Berne,German,Urban,1,1,High support
+360,Wohlen bei Bern,Bern / Berne,German,Intermediate,1,1,High support
+361,Zollikofen,Bern / Berne,German,Urban,1,1,High support
+362,Ittigen,Bern / Berne,German,Urban,1,1,High support
+363,Ostermundigen,Bern / Berne,German,Urban,1,1,High support
+371,Biel/Bienne,Bern / Berne,German,Urban,1,1,High support
+372,Evilard,Bern / Berne,German,Urban,1,1,High support
+381,Arch,Bern / Berne,German,Intermediate,2,4,Low support
+382,Büetigen,Bern / Berne,German,Intermediate,2,3,Medium support
+383,Büren an der Aare,Bern / Berne,German,Intermediate,1,3,Medium support
+385,Diessbach bei Büren,Bern / Berne,German,Rural,2,3,Medium support
+386,Dotzigen,Bern / Berne,German,Intermediate,1,3,Medium support
+387,Lengnau (BE),Bern / Berne,German,Urban,2,3,Medium support
+388,Leuzigen,Bern / Berne,German,Rural,2,3,Medium support
+390,Meinisberg,Bern / Berne,German,Rural,2,3,Medium support
+391,Oberwil bei Büren,Bern / Berne,German,Rural,2,3,Medium support
+392,Pieterlen,Bern / Berne,German,Intermediate,1,3,Medium support
+393,Rüti bei Büren,Bern / Berne,German,Rural,2,3,Medium support
+394,Wengi,Bern / Berne,German,Rural,2,3,Medium support
+401,Aefligen,Bern / Berne,German,Urban,2,4,Low support
+402,Alchenstorf,Bern / Berne,German,Rural,2,4,Low support
+403,Bäriswil,Bern / Berne,German,Intermediate,1,3,Medium support
+404,Burgdorf,Bern / Berne,German,Urban,1,1,High support
+405,Ersigen,Bern / Berne,German,Urban,2,3,Medium support
+406,Hasle bei Burgdorf,Bern / Berne,German,Intermediate,2,3,Medium support
+407,Heimiswil,Bern / Berne,German,Rural,2,4,Low support
+409,Hindelbank,Bern / Berne,German,Intermediate,1,3,Medium support
+410,Höchstetten,Bern / Berne,German,Rural,2,4,Low support
+411,Kernenried,Bern / Berne,German,Rural,2,3,Medium support
+412,Kirchberg (BE),Bern / Berne,German,Urban,1,3,Medium support
+413,Koppigen,Bern / Berne,German,Intermediate,2,3,Medium support
+414,Krauchthal,Bern / Berne,German,Rural,2,3,Medium support
+415,Lyssach,Bern / Berne,German,Intermediate,2,3,Medium support
+418,Oberburg,Bern / Berne,German,Urban,2,3,Medium support
+420,Rüdtligen-Alchenflüh,Bern / Berne,German,Urban,2,3,Medium support
+421,Rumendingen,Bern / Berne,German,Rural,2,4,Low support
+423,Willadingen,Bern / Berne,German,Rural,2,4,Low support
+424,Wynigen,Bern / Berne,German,Rural,2,4,Low support
+431,Corgémont,Bern / Berne,French,Rural,1,2,Mixed support
+432,Cormoret,Bern / Berne,French,Rural,1,2,Mixed support
+433,Cortébert,Bern / Berne,French,Rural,1,2,Mixed support
+434,Courtelary,Bern / Berne,French,Rural,1,2,Mixed support
+435,La Ferrière,Bern / Berne,French,Rural,1,2,Mixed support
+437,Mont-Tramelan,Bern / Berne,German,Rural,2,4,Low support
+438,Orvin,Bern / Berne,French,Rural,1,2,Mixed support
+441,Renan (BE),Bern / Berne,French,Rural,1,2,Mixed support
+442,Romont (BE),Bern / Berne,French,Rural,2,3,Medium support
+443,Saint-Imier,Bern / Berne,French,Intermediate,1,2,Mixed support
+444,Sonceboz-Sombeval,Bern / Berne,French,Rural,2,2,Mixed support
+445,Sonvilier,Bern / Berne,French,Rural,1,2,Mixed support
+446,Tramelan,Bern / Berne,French,Intermediate,1,2,Mixed support
+448,Villeret,Bern / Berne,French,Intermediate,1,2,Mixed support
+449,Sauge,Bern / Berne,French,Rural,1,1,High support
+450,Péry-La Heutte,Bern / Berne,French,Rural,1,2,Mixed support
+491,Brüttelen,Bern / Berne,German,Rural,2,3,Medium support
+492,Erlach,Bern / Berne,German,Intermediate,1,1,High support
+493,Finsterhennen,Bern / Berne,German,Rural,2,4,Low support
+494,Gals,Bern / Berne,German,Intermediate,1,3,Medium support
+495,Gampelen,Bern / Berne,German,Intermediate,2,3,Medium support
+496,Ins,Bern / Berne,German,Intermediate,1,1,High support
+497,Lüscherz,Bern / Berne,German,Rural,2,3,Medium support
+498,Müntschemier,Bern / Berne,German,Rural,2,4,Low support
+499,Siselen,Bern / Berne,German,Rural,2,4,Low support
+500,Treiten,Bern / Berne,German,Rural,2,4,Low support
+501,Tschugg,Bern / Berne,German,Rural,1,1,High support
+502,Vinelz,Bern / Berne,German,Rural,1,3,Medium support
+533,Bätterkinden,Bern / Berne,German,Intermediate,1,1,High support
+538,Fraubrunnen,Bern / Berne,German,Intermediate,1,1,High support
+540,Jegenstorf,Bern / Berne,German,Intermediate,1,1,High support
+541,Iffwil,Bern / Berne,German,Rural,1,2,Mixed support
+543,Mattstetten,Bern / Berne,German,Intermediate,1,3,Medium support
+544,Moosseedorf,Bern / Berne,German,Urban,1,1,High support
+546,Münchenbuchsee,Bern / Berne,German,Intermediate,1,1,High support
+551,Urtenen-Schönbühl,Bern / Berne,German,Urban,1,1,High support
+552,Utzenstorf,Bern / Berne,German,Intermediate,1,3,Medium support
+553,Wiggiswil,Bern / Berne,German,Rural,2,4,Low support
+554,Wiler bei Utzenstorf,Bern / Berne,German,Rural,2,3,Medium support
+556,Zielebach,Bern / Berne,German,Intermediate,2,4,Low support
+557,Zuzwil (BE),Bern / Berne,German,Rural,1,3,Medium support
+561,Adelboden,Bern / Berne,German,Intermediate,2,4,Low support
+562,Aeschi bei Spiez,Bern / Berne,German,Rural,2,3,Medium support
+563,Frutigen,Bern / Berne,German,Intermediate,2,4,Low support
+564,Kandergrund,Bern / Berne,German,Rural,2,4,Low support
+565,Kandersteg,Bern / Berne,German,Rural,2,3,Medium support
+566,Krattigen,Bern / Berne,German,Intermediate,2,3,Medium support
+567,Reichenbach im Kandertal,Bern / Berne,German,Rural,2,4,Low support
+571,Beatenberg,Bern / Berne,German,Rural,2,3,Medium support
+572,Bönigen,Bern / Berne,German,Urban,2,3,Medium support
+573,Brienz (BE),Bern / Berne,German,Intermediate,2,3,Medium support
+574,Brienzwiler,Bern / Berne,German,Rural,2,3,Medium support
+575,Därligen,Bern / Berne,German,Rural,1,2,Mixed support
+576,Grindelwald,Bern / Berne,German,Intermediate,2,4,Low support
+577,Gsteigwiler,Bern / Berne,German,Rural,1,3,Medium support
+578,Gündlischwand,Bern / Berne,German,Rural,2,4,Low support
+579,Habkern,Bern / Berne,German,Rural,2,4,Low support
+580,Hofstetten bei Brienz,Bern / Berne,German,Rural,2,3,Medium support
+581,Interlaken,Bern / Berne,German,Urban,1,1,High support
+582,Iseltwald,Bern / Berne,German,Rural,2,4,Low support
+584,Lauterbrunnen,Bern / Berne,German,Rural,2,4,Low support
+585,Leissigen,Bern / Berne,German,Rural,2,3,Medium support
+586,Lütschental,Bern / Berne,German,Rural,2,4,Low support
+587,Matten bei Interlaken,Bern / Berne,German,Urban,1,3,Medium support
+588,Niederried bei Interlaken,Bern / Berne,German,Rural,1,3,Medium support
+589,Oberried am Brienzersee,Bern / Berne,German,Rural,1,1,High support
+590,Ringgenberg (BE),Bern / Berne,German,Intermediate,1,3,Medium support
+591,Saxeten,Bern / Berne,German,Rural,2,4,Low support
+592,Schwanden bei Brienz,Bern / Berne,German,Intermediate,2,3,Medium support
+593,Unterseen,Bern / Berne,German,Urban,1,3,Medium support
+594,Wilderswil,Bern / Berne,German,Intermediate,2,3,Medium support
+602,Arni (BE),Bern / Berne,German,Rural,2,4,Low support
+603,Biglen,Bern / Berne,German,Intermediate,2,3,Medium support
+605,Bowil,Bern / Berne,German,Rural,2,4,Low support
+606,Brenzikofen,Bern / Berne,German,Rural,2,3,Medium support
+607,Freimettigen,Bern / Berne,German,Intermediate,2,4,Low support
+608,Grosshöchstetten,Bern / Berne,German,Intermediate,1,3,Medium support
+609,Häutligen,Bern / Berne,German,Rural,2,4,Low support
+610,Herbligen,Bern / Berne,German,Rural,2,4,Low support
+611,Kiesen,Bern / Berne,German,Intermediate,2,3,Medium support
+612,Konolfingen,Bern / Berne,German,Intermediate,1,3,Medium support
+613,Landiswil,Bern / Berne,German,Rural,2,4,Low support
+614,Linden,Bern / Berne,German,Rural,2,4,Low support
+615,Mirchel,Bern / Berne,German,Rural,2,4,Low support
+616,Münsingen,Bern / Berne,German,Urban,1,1,High support
+617,Niederhünigen,Bern / Berne,German,Intermediate,1,3,Medium support
+619,Oberdiessbach,Bern / Berne,German,Intermediate,2,3,Medium support
+620,Oberthal,Bern / Berne,German,Rural,2,4,Low support
+622,Oppligen,Bern / Berne,German,Intermediate,1,3,Medium support
+623,Rubigen,Bern / Berne,German,Intermediate,1,1,High support
+626,Walkringen,Bern / Berne,German,Rural,2,3,Medium support
+627,Worb,Bern / Berne,German,Intermediate,1,1,High support
+628,Zäziwil,Bern / Berne,German,Intermediate,2,3,Medium support
+630,Allmendingen,Bern / Berne,German,Rural,1,3,Medium support
+632,Wichtrach,Bern / Berne,German,Intermediate,1,3,Medium support
+662,Ferenbalm,Bern / Berne,German,Rural,2,3,Medium support
+663,Frauenkappelen,Bern / Berne,German,Intermediate,1,1,High support
+665,Gurbrü,Bern / Berne,German,Rural,2,3,Medium support
+666,Kriechenwil,Bern / Berne,German,Rural,2,3,Medium support
+667,Laupen,Bern / Berne,German,Intermediate,1,1,High support
+668,Mühleberg,Bern / Berne,German,Rural,2,3,Medium support
+669,Münchenwiler,Bern / Berne,German,Urban,2,3,Medium support
+670,Neuenegg,Bern / Berne,German,Intermediate,2,3,Medium support
+671,Wileroltigen,Bern / Berne,German,Rural,2,4,Low support
+681,Belprahon,Bern / Berne,French,Rural,1,2,Mixed support
+683,Champoz,Bern / Berne,French,Rural,2,4,Low support
+687,Corcelles (BE),Bern / Berne,French,Rural,2,4,Low support
+690,Court,Bern / Berne,French,Rural,2,4,Low support
+691,Crémines,Bern / Berne,French,Rural,1,2,Mixed support
+692,Eschert,Bern / Berne,French,Intermediate,2,2,Mixed support
+694,Grandval,Bern / Berne,French,Rural,2,2,Mixed support
+696,Loveresse,Bern / Berne,French,Rural,2,2,Mixed support
+701,Perrefitte,Bern / Berne,French,Rural,2,2,Mixed support
+703,Reconvilier,Bern / Berne,French,Rural,2,2,Mixed support
+704,Roches (BE),Bern / Berne,French,Rural,2,4,Low support
+706,Saicourt,Bern / Berne,French,Rural,2,4,Low support
+707,Saules (BE),Bern / Berne,French,Rural,2,2,Mixed support
+708,Schelten,Bern / Berne,German,Rural,1,1,High support
+709,Seehof,Bern / Berne,German,Rural,2,4,Low support
+711,Sorvilier,Bern / Berne,French,Rural,1,2,Mixed support
+713,Tavannes,Bern / Berne,French,Rural,1,2,Mixed support
+715,Rebévelier,Bern / Berne,German,Rural,2,2,Mixed support
+716,Petit-Val,Bern / Berne,French,Rural,1,2,Mixed support
+717,Valbirse,Bern / Berne,French,Intermediate,2,2,Mixed support
+723,La Neuveville,Bern / Berne,French,Intermediate,1,1,High support
+724,Nods,Bern / Berne,French,Rural,1,2,Mixed support
+726,Plateau de Diesse,Bern / Berne,French,Rural,1,1,High support
+731,Aegerten,Bern / Berne,German,Urban,1,3,Medium support
+732,Bellmund,Bern / Berne,German,Urban,1,3,Medium support
+733,Brügg,Bern / Berne,German,Urban,1,1,High support
+734,Bühl,Bern / Berne,German,Rural,2,3,Medium support
+735,Epsach,Bern / Berne,German,Rural,2,4,Low support
+736,Hagneck,Bern / Berne,German,Intermediate,1,3,Medium support
+737,Hermrigen,Bern / Berne,German,Rural,2,3,Medium support
+738,Jens,Bern / Berne,German,Intermediate,1,3,Medium support
+739,Ipsach,Bern / Berne,German,Urban,1,1,High support
+740,Ligerz,Bern / Berne,German,Rural,1,1,High support
+741,Merzligen,Bern / Berne,German,Rural,1,1,High support
+742,Mörigen,Bern / Berne,German,Intermediate,2,3,Medium support
+743,Nidau,Bern / Berne,German,Urban,1,1,High support
+744,Orpund,Bern / Berne,German,Intermediate,2,3,Medium support
+745,Port,Bern / Berne,German,Urban,1,1,High support
+746,Safnern,Bern / Berne,German,Intermediate,2,3,Medium support
+747,Scheuren,Bern / Berne,German,Intermediate,2,3,Medium support
+748,Schwadernau,Bern / Berne,German,Urban,2,3,Medium support
+749,Studen (BE),Bern / Berne,German,Urban,2,3,Medium support
+750,Sutz-Lattrigen,Bern / Berne,German,Intermediate,1,1,High support
+751,Täuffelen,Bern / Berne,German,Intermediate,1,3,Medium support
+754,Walperswil,Bern / Berne,German,Rural,2,4,Low support
+755,Worben,Bern / Berne,German,Urban,2,3,Medium support
+756,Twann-Tüscherz,Bern / Berne,German,Rural,1,1,High support
+761,Därstetten,Bern / Berne,German,Rural,2,4,Low support
+762,Diemtigen,Bern / Berne,German,Rural,2,4,Low support
+763,Erlenbach im Simmental,Bern / Berne,German,Rural,2,4,Low support
+766,Oberwil im Simmental,Bern / Berne,German,Rural,2,4,Low support
+767,Reutigen,Bern / Berne,German,Rural,2,4,Low support
+768,Spiez,Bern / Berne,German,Urban,1,1,High support
+769,Wimmis,Bern / Berne,German,Intermediate,2,3,Medium support
+770,Stocken-Höfen,Bern / Berne,German,Rural,2,4,Low support
+782,Guttannen,Bern / Berne,German,Rural,2,4,Low support
+783,Hasliberg,Bern / Berne,German,Rural,2,4,Low support
+784,Innertkirchen,Bern / Berne,German,Rural,2,4,Low support
+785,Meiringen,Bern / Berne,German,Intermediate,2,3,Medium support
+786,Schattenhalb,Bern / Berne,German,Intermediate,2,4,Low support
+791,Boltigen,Bern / Berne,German,Rural,2,4,Low support
+792,Lenk,Bern / Berne,German,Rural,2,4,Low support
+793,St. Stephan,Bern / Berne,German,Rural,2,4,Low support
+794,Zweisimmen,Bern / Berne,German,Rural,2,3,Medium support
+841,Gsteig,Bern / Berne,German,Rural,2,4,Low support
+842,Lauenen,Bern / Berne,German,Rural,2,4,Low support
+843,Saanen,Bern / Berne,German,Intermediate,2,4,Low support
+852,Guggisberg,Bern / Berne,German,Rural,2,4,Low support
+853,Rüschegg,Bern / Berne,German,Rural,2,3,Medium support
+855,Schwarzenburg,Bern / Berne,German,Intermediate,1,3,Medium support
+861,Belp,Bern / Berne,German,Intermediate,1,3,Medium support
+863,Burgistein,Bern / Berne,German,Rural,1,3,Medium support
+866,Gerzensee,Bern / Berne,German,Rural,1,3,Medium support
+867,Gurzelen,Bern / Berne,German,Intermediate,2,3,Medium support
+868,Jaberg,Bern / Berne,German,Intermediate,1,3,Medium support
+869,Kaufdorf,Bern / Berne,German,Intermediate,1,1,High support
+870,Kehrsatz,Bern / Berne,German,Urban,1,1,High support
+872,Kirchdorf (BE),Bern / Berne,German,Rural,2,3,Medium support
+879,Riggisberg,Bern / Berne,German,Intermediate,2,4,Low support
+880,Rüeggisberg,Bern / Berne,German,Rural,2,4,Low support
+883,Seftigen,Bern / Berne,German,Intermediate,1,3,Medium support
+884,Toffen,Bern / Berne,German,Intermediate,1,3,Medium support
+885,Uttigen,Bern / Berne,German,Intermediate,1,3,Medium support
+886,Wattenwil,Bern / Berne,German,Intermediate,2,3,Medium support
+888,Wald (BE),Bern / Berne,German,Rural,2,3,Medium support
+901,Eggiwil,Bern / Berne,German,Rural,2,4,Low support
+902,Langnau im Emmental,Bern / Berne,German,Intermediate,1,2,Mixed support
+903,Lauperswil,Bern / Berne,German,Rural,2,4,Low support
+904,Röthenbach im Emmental,Bern / Berne,German,Rural,2,4,Low support
+905,Rüderswil,Bern / Berne,German,Rural,2,4,Low support
+906,Schangnau,Bern / Berne,German,Rural,2,4,Low support
+907,Signau,Bern / Berne,German,Rural,2,4,Low support
+908,Trub,Bern / Berne,German,Rural,2,4,Low support
+909,Trubschachen,Bern / Berne,German,Rural,2,2,Mixed support
+921,Amsoldingen,Bern / Berne,German,Rural,1,3,Medium support
+922,Blumenstein,Bern / Berne,German,Intermediate,2,4,Low support
+923,Buchholterberg,Bern / Berne,German,Rural,2,4,Low support
+924,Eriz,Bern / Berne,German,Rural,2,4,Low support
+925,Fahrni,Bern / Berne,German,Rural,2,4,Low support
+927,Heiligenschwendi,Bern / Berne,German,Rural,1,3,Medium support
+928,Heimberg,Bern / Berne,German,Urban,2,3,Medium support
+929,Hilterfingen,Bern / Berne,German,Urban,1,1,High support
+931,Homberg,Bern / Berne,German,Rural,2,4,Low support
+932,Horrenbach-Buchen,Bern / Berne,German,Rural,2,4,Low support
+934,Oberhofen am Thunersee,Bern / Berne,German,Urban,1,1,High support
+935,Oberlangenegg,Bern / Berne,German,Rural,2,4,Low support
+936,Pohlern,Bern / Berne,German,Rural,2,4,Low support
+938,Sigriswil,Bern / Berne,German,Intermediate,2,3,Medium support
+939,Steffisburg,Bern / Berne,German,Urban,1,1,High support
+940,Teuffenthal (BE),Bern / Berne,German,Rural,2,4,Low support
+941,Thierachern,Bern / Berne,German,Intermediate,2,3,Medium support
+942,Thun,Bern / Berne,German,Urban,1,1,High support
+943,Uebeschi,Bern / Berne,German,Rural,2,4,Low support
+944,Uetendorf,Bern / Berne,German,Intermediate,2,3,Medium support
+945,Unterlangenegg,Bern / Berne,German,Rural,2,4,Low support
+946,Wachseldorn,Bern / Berne,German,Rural,2,4,Low support
+948,Forst-Längenbühl,Bern / Berne,German,Intermediate,2,3,Medium support
+951,Affoltern im Emmental,Bern / Berne,German,Rural,2,4,Low support
+952,Dürrenroth,Bern / Berne,German,Rural,2,4,Low support
+953,Eriswil,Bern / Berne,German,Rural,2,4,Low support
+954,Huttwil,Bern / Berne,German,Intermediate,2,3,Medium support
+955,Lützelflüh,Bern / Berne,German,Rural,2,4,Low support
+956,Rüegsau,Bern / Berne,German,Intermediate,2,4,Low support
+957,Sumiswald,Bern / Berne,German,Rural,2,4,Low support
+958,Trachselwald,Bern / Berne,German,Rural,2,4,Low support
+959,Walterswil (BE),Bern / Berne,German,Rural,2,4,Low support
+960,Wyssachen,Bern / Berne,German,Rural,2,4,Low support
+971,Attiswil,Bern / Berne,German,Rural,2,3,Medium support
+972,Berken,Bern / Berne,German,Rural,2,4,Low support
+973,Bettenhausen,Bern / Berne,German,Rural,2,3,Medium support
+975,Farnern,Bern / Berne,German,Rural,2,3,Medium support
+976,Graben,Bern / Berne,German,Rural,2,4,Low support
+977,Heimenhausen,Bern / Berne,German,Rural,2,3,Medium support
+979,Herzogenbuchsee,Bern / Berne,German,Urban,1,3,Medium support
+980,Inkwil,Bern / Berne,German,Rural,2,3,Medium support
+981,Niederbipp,Bern / Berne,German,Urban,2,3,Medium support
+982,Niederönz,Bern / Berne,German,Urban,1,3,Medium support
+983,Oberbipp,Bern / Berne,German,Rural,2,3,Medium support
+985,Ochlenberg,Bern / Berne,German,Rural,2,4,Low support
+987,Rumisberg,Bern / Berne,German,Rural,2,4,Low support
+988,Seeberg,Bern / Berne,German,Rural,2,3,Medium support
+989,Thörigen,Bern / Berne,German,Rural,2,4,Low support
+990,Walliswil bei Niederbipp,Bern / Berne,German,Rural,2,4,Low support
+991,Walliswil bei Wangen,Bern / Berne,German,Rural,2,3,Medium support
+992,Wangen an der Aare,Bern / Berne,German,Rural,2,3,Medium support
+995,Wiedlisbach,Bern / Berne,German,Rural,2,3,Medium support
+1001,Doppleschwand,Luzern,German,Rural,2,4,Low support
+1002,Entlebuch,Luzern,German,Rural,2,4,Low support
+1004,Flühli,Luzern,German,Rural,2,4,Low support
+1005,Hasle (LU),Luzern,German,Rural,2,4,Low support
+1007,Romoos,Luzern,German,Rural,2,4,Low support
+1008,Schüpfheim,Luzern,German,Intermediate,2,4,Low support
+1009,Werthenstein,Luzern,German,Rural,2,4,Low support
+1010,Escholzmatt-Marbach,Luzern,German,Rural,2,4,Low support
+1021,Aesch (LU),Luzern,German,Rural,2,4,Low support
+1023,Ballwil,Luzern,German,Intermediate,2,4,Low support
+1024,Emmen,Luzern,German,Urban,1,3,Medium support
+1025,Ermensee,Luzern,German,Intermediate,2,3,Medium support
+1026,Eschenbach (LU),Luzern,German,Intermediate,2,3,Medium support
+1030,Hitzkirch,Luzern,German,Intermediate,2,3,Medium support
+1031,Hochdorf,Luzern,German,Urban,2,3,Medium support
+1032,Hohenrain,Luzern,German,Rural,2,4,Low support
+1033,Inwil,Luzern,German,Intermediate,2,4,Low support
+1037,Rain,Luzern,German,Intermediate,2,4,Low support
+1039,Römerswil,Luzern,German,Rural,2,4,Low support
+1040,Rothenburg,Luzern,German,Urban,1,3,Medium support
+1041,Schongau,Luzern,German,Rural,2,4,Low support
+1051,Adligenswil,Luzern,German,Urban,1,1,High support
+1052,Buchrain,Luzern,German,Urban,1,3,Medium support
+1053,Dierikon,Luzern,German,Urban,2,3,Medium support
+1054,Ebikon,Luzern,German,Urban,1,3,Medium support
+1055,Gisikon,Luzern,German,Intermediate,2,3,Medium support
+1056,Greppen,Luzern,German,Intermediate,2,3,Medium support
+1058,Horw,Luzern,German,Urban,1,1,High support
+1059,Kriens,Luzern,German,Urban,1,1,High support
+1061,Luzern,Luzern,German,Urban,1,1,High support
+1062,Malters,Luzern,German,Intermediate,2,3,Medium support
+1063,Meggen,Luzern,German,Urban,1,3,Medium support
+1064,Meierskappel,Luzern,German,Intermediate,2,3,Medium support
+1065,Root,Luzern,German,Intermediate,2,3,Medium support
+1066,Schwarzenberg,Luzern,German,Rural,2,4,Low support
+1067,Udligenswil,Luzern,German,Intermediate,1,3,Medium support
+1068,Vitznau,Luzern,German,Rural,1,3,Medium support
+1069,Weggis,Luzern,German,Intermediate,2,3,Medium support
+1081,Beromünster,Luzern,German,Intermediate,2,4,Low support
+1082,Büron,Luzern,German,Rural,2,3,Medium support
+1083,Buttisholz,Luzern,German,Intermediate,2,4,Low support
+1084,Eich,Luzern,German,Rural,2,3,Medium support
+1085,Geuensee,Luzern,German,Rural,1,3,Medium support
+1086,Grosswangen,Luzern,German,Intermediate,2,4,Low support
+1088,Hildisrieden,Luzern,German,Rural,2,3,Medium support
+1089,Knutwil,Luzern,German,Rural,2,3,Medium support
+1091,Mauensee,Luzern,German,Rural,1,3,Medium support
+1093,Neuenkirch,Luzern,German,Intermediate,2,3,Medium support
+1094,Nottwil,Luzern,German,Rural,2,3,Medium support
+1095,Oberkirch,Luzern,German,Urban,1,3,Medium support
+1097,Rickenbach (LU),Luzern,German,Rural,2,4,Low support
+1098,Ruswil,Luzern,German,Intermediate,2,4,Low support
+1099,Schenkon,Luzern,German,Urban,2,3,Medium support
+1100,Schlierbach,Luzern,German,Rural,2,4,Low support
+1102,Sempach,Luzern,German,Rural,1,3,Medium support
+1103,Sursee,Luzern,German,Urban,1,1,High support
+1104,Triengen,Luzern,German,Intermediate,2,4,Low support
+1107,Wolhusen,Luzern,German,Intermediate,2,4,Low support
+1121,Alberswil,Luzern,German,Rural,2,4,Low support
+1122,Altbüron,Luzern,German,Rural,2,4,Low support
+1123,Altishofen,Luzern,German,Intermediate,2,4,Low support
+1125,Dagmersellen,Luzern,German,Rural,2,4,Low support
+1127,Egolzwil,Luzern,German,Rural,2,4,Low support
+1128,Ettiswil,Luzern,German,Rural,2,4,Low support
+1129,Fischbach,Luzern,German,Rural,2,4,Low support
+1131,Grossdietwil,Luzern,German,Rural,2,4,Low support
+1132,Hergiswil bei Willisau,Luzern,German,Rural,2,4,Low support
+1135,Luthern,Luzern,German,Rural,2,4,Low support
+1136,Menznau,Luzern,German,Rural,2,4,Low support
+1137,Nebikon,Luzern,German,Intermediate,2,4,Low support
+1139,Pfaffnau,Luzern,German,Rural,2,4,Low support
+1140,Reiden,Luzern,German,Rural,2,4,Low support
+1142,Roggliswil,Luzern,German,Rural,2,4,Low support
+1143,Schötz,Luzern,German,Intermediate,2,4,Low support
+1145,Ufhusen,Luzern,German,Rural,2,4,Low support
+1146,Wauwil,Luzern,German,Rural,2,3,Medium support
+1147,Wikon,Luzern,German,Urban,2,3,Medium support
+1150,Zell (LU),Luzern,German,Rural,2,4,Low support
+1151,Willisau,Luzern,German,Intermediate,2,4,Low support
+1201,Altdorf (UR),Uri,German,Urban,1,1,High support
+1202,Andermatt,Uri,German,Intermediate,2,4,Low support
+1203,Attinghausen,Uri,German,Urban,2,4,Low support
+1205,Bürglen (UR),Uri,German,Urban,2,4,Low support
+1206,Erstfeld,Uri,German,Intermediate,2,3,Medium support
+1207,Flüelen,Uri,German,Urban,2,4,Low support
+1208,Göschenen,Uri,German,Rural,2,4,Low support
+1209,Gurtnellen,Uri,German,Rural,2,4,Low support
+1210,Hospental,Uri,German,Rural,2,4,Low support
+1211,Isenthal,Uri,German,Rural,2,4,Low support
+1212,Realp,Uri,German,Rural,2,4,Low support
+1213,Schattdorf,Uri,German,Urban,2,4,Low support
+1214,Seedorf (UR),Uri,German,Intermediate,2,4,Low support
+1215,Seelisberg,Uri,German,Rural,2,4,Low support
+1216,Silenen,Uri,German,Rural,2,4,Low support
+1217,Sisikon,Uri,German,Rural,2,4,Low support
+1218,Spiringen,Uri,German,Rural,2,4,Low support
+1219,Unterschächen,Uri,German,Rural,2,4,Low support
+1220,Wassen,Uri,German,Rural,2,4,Low support
+1301,Einsiedeln,Schwyz,German,Urban,2,4,Low support
+1311,Gersau,Schwyz,German,Rural,2,3,Medium support
+1321,Feusisberg,Schwyz,German,Intermediate,2,4,Low support
+1322,Freienbach,Schwyz,German,Urban,2,3,Medium support
+1323,Wollerau,Schwyz,German,Urban,2,3,Medium support
+1331,Küssnacht (SZ),Schwyz,German,Urban,2,3,Medium support
+1341,Altendorf,Schwyz,German,Urban,2,3,Medium support
+1342,Galgenen,Schwyz,German,Intermediate,2,4,Low support
+1343,Innerthal,Schwyz,German,Rural,2,4,Low support
+1344,Lachen,Schwyz,German,Urban,2,3,Medium support
+1345,Reichenburg,Schwyz,German,Intermediate,2,4,Low support
+1346,Schübelbach,Schwyz,German,Urban,2,4,Low support
+1347,Tuggen,Schwyz,German,Intermediate,2,4,Low support
+1348,Vorderthal,Schwyz,German,Rural,2,4,Low support
+1349,Wangen (SZ),Schwyz,German,Urban,2,3,Medium support
+1361,Alpthal,Schwyz,German,Rural,2,4,Low support
+1362,Arth,Schwyz,German,Urban,2,4,Low support
+1363,Illgau,Schwyz,German,Rural,2,4,Low support
+1364,Ingenbohl,Schwyz,German,Intermediate,2,3,Medium support
+1365,Lauerz,Schwyz,German,Rural,2,4,Low support
+1366,Morschach,Schwyz,German,Rural,2,4,Low support
+1367,Muotathal,Schwyz,German,Intermediate,2,4,Low support
+1368,Oberiberg,Schwyz,German,Rural,2,4,Low support
+1369,Riemenstalden,Schwyz,German,Rural,2,4,Low support
+1370,Rothenthurm,Schwyz,German,Rural,2,4,Low support
+1371,Sattel,Schwyz,German,Rural,2,4,Low support
+1372,Schwyz,Schwyz,German,Urban,2,3,Medium support
+1373,Steinen,Schwyz,German,Rural,2,4,Low support
+1374,Steinerberg,Schwyz,German,Rural,2,4,Low support
+1375,Unteriberg,Schwyz,German,Rural,2,4,Low support
+1401,Alpnach,Obwalden,German,Rural,2,4,Low support
+1402,Engelberg,Obwalden,German,Intermediate,2,3,Medium support
+1403,Giswil,Obwalden,German,Rural,2,4,Low support
+1404,Kerns,Obwalden,German,Rural,2,4,Low support
+1405,Lungern,Obwalden,German,Rural,2,4,Low support
+1406,Sachseln,Obwalden,German,Intermediate,2,3,Medium support
+1407,Sarnen,Obwalden,German,Urban,2,3,Medium support
+1501,Beckenried,Nidwalden,German,Rural,2,4,Low support
+1502,Buochs,Nidwalden,German,Rural,2,4,Low support
+1503,Dallenwil,Nidwalden,German,Rural,2,4,Low support
+1504,Emmetten,Nidwalden,German,Rural,2,4,Low support
+1505,Ennetbürgen,Nidwalden,German,Rural,2,4,Low support
+1506,Ennetmoos,Nidwalden,German,Rural,2,4,Low support
+1507,Hergiswil (NW),Nidwalden,German,Intermediate,2,4,Low support
+1508,Oberdorf (NW),Nidwalden,German,Urban,2,4,Low support
+1509,Stans,Nidwalden,German,Urban,1,1,High support
+1510,Stansstad,Nidwalden,German,Urban,2,3,Medium support
+1511,Wolfenschiessen,Nidwalden,German,Rural,2,4,Low support
+1630,Glarus Nord,Glarus,German,Urban,2,3,Medium support
+1631,Glarus Süd,Glarus,German,Rural,2,3,Medium support
+1632,Glarus,Glarus,German,Urban,1,1,High support
+1701,Baar,Zug,German,Urban,2,3,Medium support
+1702,Cham,Zug,German,Urban,1,3,Medium support
+1703,Hünenberg,Zug,German,Urban,2,3,Medium support
+1704,Menzingen,Zug,German,Intermediate,2,3,Medium support
+1705,Neuheim,Zug,German,Intermediate,2,4,Low support
+1706,Oberägeri,Zug,German,Urban,2,4,Low support
+1707,Risch,Zug,German,Urban,2,3,Medium support
+1708,Steinhausen,Zug,German,Urban,1,3,Medium support
+1709,Unterägeri,Zug,German,Urban,2,3,Medium support
+1710,Walchwil,Zug,German,Intermediate,2,3,Medium support
+1711,Zug,Zug,German,Urban,1,1,High support
+2008,Châtillon (FR),Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2011,Cugy (FR),Fribourg / Freiburg,French,Rural,2,4,Low support
+2022,Gletterens,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2025,Lully (FR),Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2029,Montagny (FR),Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2035,Nuvilly,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2038,Prévondavaux,Fribourg / Freiburg,French,Rural,2,4,Low support
+2041,Saint-Aubin (FR),Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2043,Sévaz,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2044,Surpierre,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2045,Vallon,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2050,Les Montets,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2051,Delley-Portalban,Fribourg / Freiburg,French,Rural,2,3,Medium support
+2053,Belmont-Broye,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2054,Estavayer,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2055,Cheyres-Châbles,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2063,Billens-Hennens,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2067,Le Châtelard,Fribourg / Freiburg,French,Rural,2,4,Low support
+2068,Châtonnaye,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2079,Grangettes,Fribourg / Freiburg,French,Rural,2,4,Low support
+2086,Massonnens,Fribourg / Freiburg,French,Rural,2,4,Low support
+2087,Mézières (FR),Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2096,Romont (FR),Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2097,Rue,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2099,Siviriez,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2102,Ursy,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2113,Vuisternens-devant-Romont,Fribourg / Freiburg,French,Rural,2,4,Low support
+2114,Villorsonnens,Fribourg / Freiburg,French,Rural,2,4,Low support
+2115,Torny,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2121,Haut-Intyamon,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2122,Pont-en-Ogoz,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2123,Botterens,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2124,Broc,Fribourg / Freiburg,French,Intermediate,2,2,Mixed support
+2125,Bulle,Fribourg / Freiburg,French,Urban,1,2,Mixed support
+2128,Châtel-sur-Montsalvens,Fribourg / Freiburg,French,Rural,2,3,Medium support
+2129,Corbières,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2130,Crésuz,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2131,Echarlens,Fribourg / Freiburg,French,Urban,1,2,Mixed support
+2134,Grandvillard,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2135,Gruyères,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2137,Hauteville,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2138,Jaun,Fribourg / Freiburg,German,Rural,2,4,Low support
+2140,Marsens,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2143,Morlon,Fribourg / Freiburg,French,Urban,1,2,Mixed support
+2145,Le Pâquier (FR),Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2147,Pont-la-Ville,Fribourg / Freiburg,French,Rural,2,4,Low support
+2148,Riaz,Fribourg / Freiburg,French,Urban,2,2,Mixed support
+2149,La Roche,Fribourg / Freiburg,French,Rural,2,4,Low support
+2152,Sâles,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2153,Sorens,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2155,Vaulruz,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2160,Vuadens,Fribourg / Freiburg,French,Urban,2,2,Mixed support
+2162,Bas-Intyamon,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2163,Val-de-Charmey,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2173,Autigny,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2174,Avry,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2175,Belfaux,Fribourg / Freiburg,French,Urban,1,2,Mixed support
+2177,Chénens,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2183,Corminboeuf,Fribourg / Freiburg,French,Urban,1,2,Mixed support
+2186,Cottens (FR),Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2194,Ferpicloz,Fribourg / Freiburg,French,Intermediate,2,4,Low support
+2196,Fribourg,Fribourg / Freiburg,French,Urban,1,1,High support
+2197,Givisiez,Fribourg / Freiburg,French,Urban,1,1,High support
+2198,Granges-Paccot,Fribourg / Freiburg,French,Urban,1,2,Mixed support
+2206,Marly,Fribourg / Freiburg,French,Intermediate,1,1,High support
+2208,Matran,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2211,Neyruz (FR),Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2216,Pierrafortscha,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2220,Le Mouret,Fribourg / Freiburg,French,Intermediate,2,2,Mixed support
+2226,Treyvaux,Fribourg / Freiburg,French,Intermediate,2,2,Mixed support
+2228,Villars-sur-Glâne,Fribourg / Freiburg,French,Urban,1,1,High support
+2230,Villarsel-sur-Marly,Fribourg / Freiburg,French,Rural,2,4,Low support
+2233,Hauterive (FR),Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2234,La Brillaz,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2235,La Sonnaz,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2236,Gibloux,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2250,Courgevaux,Fribourg / Freiburg,German,Urban,1,1,High support
+2254,Courtepin,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2257,Cressier (FR),Fribourg / Freiburg,French,Rural,1,1,High support
+2258,Fräschels,Fribourg / Freiburg,German,Rural,1,3,Medium support
+2261,Greng,Fribourg / Freiburg,German,Rural,2,3,Medium support
+2262,Gurmels,Fribourg / Freiburg,German,Rural,2,3,Medium support
+2265,Kerzers,Fribourg / Freiburg,German,Intermediate,1,3,Medium support
+2266,Kleinbösingen,Fribourg / Freiburg,German,Intermediate,2,3,Medium support
+2271,Meyriez,Fribourg / Freiburg,German,Urban,1,1,High support
+2272,Misery-Courtion,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2274,Muntelier,Fribourg / Freiburg,German,Urban,1,1,High support
+2275,Murten,Fribourg / Freiburg,German,Urban,1,1,High support
+2276,Ried bei Kerzers,Fribourg / Freiburg,German,Rural,2,3,Medium support
+2284,Mont-Vully,Fribourg / Freiburg,French,Intermediate,1,1,High support
+2292,Brünisried,Fribourg / Freiburg,German,Rural,2,4,Low support
+2293,Düdingen,Fribourg / Freiburg,German,Intermediate,1,1,High support
+2294,Giffers,Fribourg / Freiburg,German,Intermediate,2,3,Medium support
+2295,Bösingen,Fribourg / Freiburg,German,Intermediate,2,3,Medium support
+2296,Heitenried,Fribourg / Freiburg,German,Rural,2,3,Medium support
+2299,Plaffeien,Fribourg / Freiburg,German,Intermediate,2,3,Medium support
+2300,Plasselb,Fribourg / Freiburg,German,Rural,2,3,Medium support
+2301,Rechthalten,Fribourg / Freiburg,German,Rural,2,3,Medium support
+2303,St. Silvester,Fribourg / Freiburg,German,Rural,2,4,Low support
+2304,St. Ursen,Fribourg / Freiburg,German,Rural,1,2,Mixed support
+2305,Schmitten (FR),Fribourg / Freiburg,German,Intermediate,1,1,High support
+2306,Tafers,Fribourg / Freiburg,German,Rural,1,3,Medium support
+2307,Tentlingen,Fribourg / Freiburg,German,Intermediate,2,3,Medium support
+2308,Ueberstorf,Fribourg / Freiburg,German,Rural,2,3,Medium support
+2309,Wünnewil-Flamatt,Fribourg / Freiburg,German,Intermediate,1,3,Medium support
+2321,Attalens,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2323,Bossonnens,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2325,Châtel-Saint-Denis,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2328,Granges (Veveyse),Fribourg / Freiburg,French,Rural,1,1,High support
+2333,Remaufens,Fribourg / Freiburg,French,Intermediate,1,2,Mixed support
+2335,Saint-Martin (FR),Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2336,Semsales,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2337,Le Flon,Fribourg / Freiburg,French,Rural,1,2,Mixed support
+2338,La Verrerie,Fribourg / Freiburg,French,Rural,2,2,Mixed support
+2401,Egerkingen,Solothurn,German,Rural,2,4,Low support
+2402,Härkingen,Solothurn,German,Intermediate,2,3,Medium support
+2403,Kestenholz,Solothurn,German,Rural,2,3,Medium support
+2404,Neuendorf,Solothurn,German,Rural,2,3,Medium support
+2405,Niederbuchsiten,Solothurn,German,Rural,2,4,Low support
+2406,Oberbuchsiten,Solothurn,German,Rural,2,3,Medium support
+2407,Oensingen,Solothurn,German,Urban,2,3,Medium support
+2408,Wolfwil,Solothurn,German,Rural,2,4,Low support
+2421,Aedermannsdorf,Solothurn,German,Rural,2,4,Low support
+2422,Balsthal,Solothurn,German,Rural,2,3,Medium support
+2424,Herbetswil,Solothurn,German,Rural,2,4,Low support
+2425,Holderbank (SO),Solothurn,German,Rural,2,4,Low support
+2426,Laupersdorf,Solothurn,German,Rural,2,4,Low support
+2427,Matzendorf,Solothurn,German,Rural,2,4,Low support
+2428,Mümliswil-Ramiswil,Solothurn,German,Rural,2,4,Low support
+2445,Biezwil,Solothurn,German,Rural,2,3,Medium support
+2455,Lüterkofen-Ichertswil,Solothurn,German,Intermediate,2,3,Medium support
+2457,Messen,Solothurn,German,Rural,2,3,Medium support
+2461,Schnottwil,Solothurn,German,Rural,2,3,Medium support
+2463,Unterramsern,Solothurn,German,Rural,2,4,Low support
+2464,Lüsslingen-Nennigkofen,Solothurn,German,Rural,1,1,High support
+2465,Buchegg,Solothurn,German,Rural,2,3,Medium support
+2471,Bättwil,Solothurn,German,Intermediate,1,3,Medium support
+2472,Büren (SO),Solothurn,German,Rural,2,3,Medium support
+2473,Dornach,Solothurn,German,Urban,1,1,High support
+2474,Gempen,Solothurn,German,Rural,1,1,High support
+2475,Hochwald,Solothurn,German,Rural,1,1,High support
+2476,Hofstetten-Flüh,Solothurn,German,Intermediate,1,3,Medium support
+2477,Metzerlen-Mariastein,Solothurn,German,Rural,2,3,Medium support
+2478,Nuglar-St. Pantaleon,Solothurn,German,Rural,1,3,Medium support
+2479,Rodersdorf,Solothurn,German,Rural,1,1,High support
+2480,Seewen,Solothurn,German,Rural,2,3,Medium support
+2481,Witterswil,Solothurn,German,Intermediate,1,3,Medium support
+2491,Hauenstein-Ifenthal,Solothurn,German,Rural,1,1,High support
+2492,Kienberg,Solothurn,German,Rural,2,3,Medium support
+2493,Lostorf,Solothurn,German,Intermediate,2,3,Medium support
+2495,Niedergösgen,Solothurn,German,Urban,2,3,Medium support
+2497,Obergösgen,Solothurn,German,Urban,2,3,Medium support
+2499,Stüsslingen,Solothurn,German,Rural,2,3,Medium support
+2500,Trimbach,Solothurn,German,Urban,1,1,High support
+2501,Winznau,Solothurn,German,Urban,1,3,Medium support
+2502,Wisen (SO),Solothurn,German,Rural,1,1,High support
+2503,Erlinsbach (SO),Solothurn,German,Urban,1,3,Medium support
+2511,Aeschi (SO),Solothurn,German,Intermediate,1,3,Medium support
+2513,Biberist,Solothurn,German,Urban,1,1,High support
+2514,Bolken,Solothurn,German,Intermediate,2,3,Medium support
+2516,Deitingen,Solothurn,German,Intermediate,2,3,Medium support
+2517,Derendingen,Solothurn,German,Urban,1,3,Medium support
+2518,Etziken,Solothurn,German,Intermediate,2,4,Low support
+2519,Gerlafingen,Solothurn,German,Urban,1,3,Medium support
+2523,Horriwil,Solothurn,German,Intermediate,2,3,Medium support
+2524,Hüniken,Solothurn,German,Intermediate,1,3,Medium support
+2525,Kriegstetten,Solothurn,German,Intermediate,2,3,Medium support
+2526,Lohn-Ammannsegg,Solothurn,German,Intermediate,1,3,Medium support
+2527,Luterbach,Solothurn,German,Intermediate,1,3,Medium support
+2528,Obergerlafingen,Solothurn,German,Intermediate,2,3,Medium support
+2530,Recherswil,Solothurn,German,Intermediate,2,3,Medium support
+2532,Subingen,Solothurn,German,Urban,2,3,Medium support
+2534,Zuchwil,Solothurn,German,Urban,1,1,High support
+2535,Drei Höfe,Solothurn,German,Rural,2,3,Medium support
+2541,Balm bei Günsberg,Solothurn,German,Rural,2,3,Medium support
+2542,Bellach,Solothurn,German,Urban,1,3,Medium support
+2543,Bettlach,Solothurn,German,Urban,2,3,Medium support
+2544,Feldbrunnen-St. Niklaus,Solothurn,German,Urban,2,3,Medium support
+2545,Flumenthal,Solothurn,German,Intermediate,2,3,Medium support
+2546,Grenchen,Solothurn,German,Urban,1,3,Medium support
+2547,Günsberg,Solothurn,German,Rural,2,3,Medium support
+2548,Hubersdorf,Solothurn,German,Intermediate,2,3,Medium support
+2549,Kammersrohr,Solothurn,German,Rural,1,2,Mixed support
+2550,Langendorf,Solothurn,German,Urban,1,1,High support
+2551,Lommiswil,Solothurn,German,Rural,2,3,Medium support
+2553,Oberdorf (SO),Solothurn,German,Urban,1,1,High support
+2554,Riedholz,Solothurn,German,Intermediate,1,3,Medium support
+2555,Rüttenen,Solothurn,German,Intermediate,1,1,High support
+2556,Selzach,Solothurn,German,Intermediate,2,3,Medium support
+2571,Boningen,Solothurn,German,Rural,2,3,Medium support
+2572,Däniken,Solothurn,German,Urban,2,3,Medium support
+2573,Dulliken,Solothurn,German,Urban,1,3,Medium support
+2574,Eppenberg-Wöschnau,Solothurn,German,Urban,2,3,Medium support
+2575,Fulenbach,Solothurn,German,Rural,2,3,Medium support
+2576,Gretzenbach,Solothurn,German,Urban,2,3,Medium support
+2578,Gunzgen,Solothurn,German,Rural,2,3,Medium support
+2579,Hägendorf,Solothurn,German,Urban,2,3,Medium support
+2580,Kappel (SO),Solothurn,German,Urban,2,3,Medium support
+2581,Olten,Solothurn,German,Urban,1,1,High support
+2582,Rickenbach (SO),Solothurn,German,Urban,2,3,Medium support
+2583,Schönenwerd,Solothurn,German,Urban,1,3,Medium support
+2584,Starrkirch-Wil,Solothurn,German,Urban,1,1,High support
+2585,Walterswil (SO),Solothurn,German,Intermediate,2,3,Medium support
+2586,Wangen bei Olten,Solothurn,German,Urban,1,3,Medium support
+2601,Solothurn,Solothurn,German,Urban,1,1,High support
+2611,Bärschwil,Solothurn,German,Rural,1,1,High support
+2612,Beinwil (SO),Solothurn,German,Rural,2,4,Low support
+2613,Breitenbach,Solothurn,German,Intermediate,2,3,Medium support
+2614,Büsserach,Solothurn,German,Intermediate,2,3,Medium support
+2615,Erschwil,Solothurn,German,Rural,2,3,Medium support
+2616,Fehren,Solothurn,German,Rural,2,3,Medium support
+2617,Grindel,Solothurn,German,Rural,1,3,Medium support
+2618,Himmelried,Solothurn,German,Rural,1,3,Medium support
+2619,Kleinlützel,Solothurn,German,Rural,1,3,Medium support
+2620,Meltingen,Solothurn,German,Intermediate,2,3,Medium support
+2621,Nunningen,Solothurn,German,Intermediate,2,3,Medium support
+2622,Zullwil,Solothurn,German,Intermediate,2,4,Low support
+2701,Basel,Basel-Stadt,German,Urban,1,1,High support
+2702,Bettingen,Basel-Stadt,German,Urban,2,3,Medium support
+2703,Riehen,Basel-Stadt,German,Urban,1,1,High support
+2761,Aesch (BL),Basel-Landschaft,German,Urban,1,3,Medium support
+2762,Allschwil,Basel-Landschaft,German,Urban,1,1,High support
+2763,Arlesheim,Basel-Landschaft,German,Urban,1,1,High support
+2764,Biel-Benken,Basel-Landschaft,German,Urban,1,3,Medium support
+2765,Binningen,Basel-Landschaft,German,Urban,1,1,High support
+2766,Birsfelden,Basel-Landschaft,German,Urban,1,1,High support
+2767,Bottmingen,Basel-Landschaft,German,Urban,1,3,Medium support
+2768,Ettingen,Basel-Landschaft,German,Intermediate,1,3,Medium support
+2769,Münchenstein,Basel-Landschaft,German,Urban,1,1,High support
+2770,Muttenz,Basel-Landschaft,German,Urban,1,1,High support
+2771,Oberwil (BL),Basel-Landschaft,German,Urban,1,1,High support
+2772,Pfeffingen,Basel-Landschaft,German,Urban,2,3,Medium support
+2773,Reinach (BL),Basel-Landschaft,German,Urban,1,1,High support
+2774,Schönenbuch,Basel-Landschaft,German,Intermediate,1,3,Medium support
+2775,Therwil,Basel-Landschaft,German,Urban,1,1,High support
+2781,Blauen,Basel-Landschaft,German,Rural,1,3,Medium support
+2782,Brislach,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2783,Burg im Leimental,Basel-Landschaft,German,Rural,1,3,Medium support
+2784,Dittingen,Basel-Landschaft,German,Intermediate,1,1,High support
+2785,Duggingen,Basel-Landschaft,German,Intermediate,1,3,Medium support
+2786,Grellingen,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2787,Laufen,Basel-Landschaft,German,Intermediate,1,1,High support
+2788,Liesberg,Basel-Landschaft,German,Rural,2,3,Medium support
+2789,Nenzlingen,Basel-Landschaft,German,Rural,1,3,Medium support
+2790,Roggenburg,Basel-Landschaft,German,Rural,2,3,Medium support
+2791,Röschenz,Basel-Landschaft,German,Intermediate,1,3,Medium support
+2792,Wahlen,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2793,Zwingen,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2821,Arisdorf,Basel-Landschaft,German,Intermediate,2,4,Low support
+2822,Augst,Basel-Landschaft,German,Urban,1,3,Medium support
+2823,Bubendorf,Basel-Landschaft,German,Intermediate,1,1,High support
+2824,Frenkendorf,Basel-Landschaft,German,Urban,1,1,High support
+2825,Füllinsdorf,Basel-Landschaft,German,Urban,1,3,Medium support
+2826,Giebenach,Basel-Landschaft,German,Rural,2,3,Medium support
+2827,Hersberg,Basel-Landschaft,German,Rural,2,3,Medium support
+2828,Lausen,Basel-Landschaft,German,Urban,1,3,Medium support
+2829,Liestal,Basel-Landschaft,German,Urban,1,1,High support
+2830,Lupsingen,Basel-Landschaft,German,Rural,1,1,High support
+2831,Pratteln,Basel-Landschaft,German,Urban,1,1,High support
+2832,Ramlinsburg,Basel-Landschaft,German,Rural,1,3,Medium support
+2833,Seltisberg,Basel-Landschaft,German,Intermediate,1,1,High support
+2834,Ziefen,Basel-Landschaft,German,Rural,1,1,High support
+2841,Anwil,Basel-Landschaft,German,Rural,1,3,Medium support
+2842,Böckten,Basel-Landschaft,German,Intermediate,1,3,Medium support
+2843,Buckten,Basel-Landschaft,German,Rural,1,1,High support
+2844,Buus,Basel-Landschaft,German,Rural,2,3,Medium support
+2845,Diepflingen,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2846,Gelterkinden,Basel-Landschaft,German,Intermediate,1,1,High support
+2847,Häfelfingen,Basel-Landschaft,German,Rural,2,2,Mixed support
+2848,Hemmiken,Basel-Landschaft,German,Rural,2,4,Low support
+2849,Itingen,Basel-Landschaft,German,Urban,1,3,Medium support
+2850,Känerkinden,Basel-Landschaft,German,Rural,2,3,Medium support
+2851,Kilchberg (BL),Basel-Landschaft,German,Rural,1,1,High support
+2852,Läufelfingen,Basel-Landschaft,German,Rural,1,3,Medium support
+2853,Maisprach,Basel-Landschaft,German,Rural,1,1,High support
+2854,Nusshof,Basel-Landschaft,German,Rural,1,3,Medium support
+2855,Oltingen,Basel-Landschaft,German,Rural,1,1,High support
+2856,Ormalingen,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2857,Rickenbach (BL),Basel-Landschaft,German,Rural,2,3,Medium support
+2858,Rothenfluh,Basel-Landschaft,German,Rural,2,3,Medium support
+2859,Rümlingen,Basel-Landschaft,German,Rural,2,4,Low support
+2860,Rünenberg,Basel-Landschaft,German,Rural,1,1,High support
+2861,Sissach,Basel-Landschaft,German,Intermediate,1,1,High support
+2862,Tecknau,Basel-Landschaft,German,Rural,2,3,Medium support
+2863,Tenniken,Basel-Landschaft,German,Rural,1,2,Mixed support
+2864,Thürnen,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2865,Wenslingen,Basel-Landschaft,German,Rural,2,3,Medium support
+2866,Wintersingen,Basel-Landschaft,German,Rural,2,4,Low support
+2867,Wittinsburg,Basel-Landschaft,German,Rural,2,3,Medium support
+2868,Zeglingen,Basel-Landschaft,German,Rural,1,2,Mixed support
+2869,Zunzgen,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2881,Arboldswil,Basel-Landschaft,German,Rural,2,4,Low support
+2882,Bennwil,Basel-Landschaft,German,Rural,2,4,Low support
+2883,Bretzwil,Basel-Landschaft,German,Rural,2,4,Low support
+2884,Diegten,Basel-Landschaft,German,Rural,2,4,Low support
+2885,Eptingen,Basel-Landschaft,German,Rural,2,4,Low support
+2886,Hölstein,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2887,Lampenberg,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2888,Langenbruck,Basel-Landschaft,German,Rural,1,1,High support
+2889,Lauwil,Basel-Landschaft,German,Rural,1,3,Medium support
+2890,Liedertswil,Basel-Landschaft,German,Rural,2,4,Low support
+2891,Niederdorf,Basel-Landschaft,German,Intermediate,2,3,Medium support
+2892,Oberdorf (BL),Basel-Landschaft,German,Intermediate,2,3,Medium support
+2893,Reigoldswil,Basel-Landschaft,German,Rural,1,3,Medium support
+2894,Titterten,Basel-Landschaft,German,Rural,1,1,High support
+2895,Waldenburg,Basel-Landschaft,German,Intermediate,1,3,Medium support
+2901,Gächlingen,Schaffhausen,German,Rural,2,3,Medium support
+2903,Löhningen,Schaffhausen,German,Rural,2,3,Medium support
+2904,Neunkirch,Schaffhausen,German,Intermediate,1,3,Medium support
+2914,Büttenhardt,Schaffhausen,German,Rural,2,3,Medium support
+2915,Dörflingen,Schaffhausen,German,Rural,1,3,Medium support
+2917,Lohn (SH),Schaffhausen,German,Rural,2,3,Medium support
+2919,Stetten (SH),Schaffhausen,German,Rural,2,3,Medium support
+2920,Thayngen,Schaffhausen,German,Intermediate,2,3,Medium support
+2931,Bargen (SH),Schaffhausen,German,Rural,2,3,Medium support
+2932,Beringen,Schaffhausen,German,Intermediate,2,3,Medium support
+2933,Buchberg,Schaffhausen,German,Rural,2,3,Medium support
+2936,Merishausen,Schaffhausen,German,Rural,2,3,Medium support
+2937,Neuhausen am Rheinfall,Schaffhausen,German,Urban,1,1,High support
+2938,Rüdlingen,Schaffhausen,German,Rural,1,3,Medium support
+2939,Schaffhausen,Schaffhausen,German,Urban,1,1,High support
+2951,Beggingen,Schaffhausen,German,Rural,2,4,Low support
+2952,Schleitheim,Schaffhausen,German,Rural,2,4,Low support
+2953,Siblingen,Schaffhausen,German,Rural,2,3,Medium support
+2961,Buch (SH),Schaffhausen,German,Rural,1,3,Medium support
+2962,Hemishofen,Schaffhausen,German,Rural,1,3,Medium support
+2963,Ramsen,Schaffhausen,German,Rural,2,3,Medium support
+2964,Stein am Rhein,Schaffhausen,German,Intermediate,1,1,High support
+2971,Hallau,Schaffhausen,German,Intermediate,2,3,Medium support
+2972,Oberhallau,Schaffhausen,German,Rural,2,4,Low support
+2973,Trasadingen,Schaffhausen,German,Intermediate,2,3,Medium support
+2974,Wilchingen,Schaffhausen,German,Rural,2,3,Medium support
+3001,Herisau,Appenzell Ausserrhoden,German,Urban,2,3,Medium support
+3002,Hundwil,Appenzell Ausserrhoden,German,Rural,2,4,Low support
+3003,Schönengrund,Appenzell Ausserrhoden,German,Rural,2,4,Low support
+3004,Schwellbrunn,Appenzell Ausserrhoden,German,Rural,2,4,Low support
+3005,Stein (AR),Appenzell Ausserrhoden,German,Rural,1,3,Medium support
+3006,Urnäsch,Appenzell Ausserrhoden,German,Rural,2,4,Low support
+3007,Waldstatt,Appenzell Ausserrhoden,German,Intermediate,2,4,Low support
+3021,Bühler,Appenzell Ausserrhoden,German,Intermediate,2,3,Medium support
+3022,Gais,Appenzell Ausserrhoden,German,Intermediate,1,3,Medium support
+3023,Speicher,Appenzell Ausserrhoden,German,Intermediate,1,1,High support
+3024,Teufen (AR),Appenzell Ausserrhoden,German,Intermediate,1,3,Medium support
+3025,Trogen,Appenzell Ausserrhoden,German,Intermediate,1,1,High support
+3031,Grub (AR),Appenzell Ausserrhoden,German,Intermediate,1,3,Medium support
+3032,Heiden,Appenzell Ausserrhoden,German,Intermediate,1,1,High support
+3033,Lutzenberg,Appenzell Ausserrhoden,German,Intermediate,2,3,Medium support
+3034,Rehetobel,Appenzell Ausserrhoden,German,Rural,1,1,High support
+3035,Reute (AR),Appenzell Ausserrhoden,German,Rural,2,3,Medium support
+3036,Wald (AR),Appenzell Ausserrhoden,German,Rural,1,3,Medium support
+3037,Walzenhausen,Appenzell Ausserrhoden,German,Intermediate,2,3,Medium support
+3038,Wolfhalden,Appenzell Ausserrhoden,German,Intermediate,2,3,Medium support
+3101,Appenzell,Appenzell Innerrhoden,German,Urban,2,4,Low support
+3102,Gonten,Appenzell Innerrhoden,German,Rural,2,4,Low support
+3104,Schlatt-Haslen,Appenzell Innerrhoden,German,Rural,2,4,Low support
+3111,Oberegg,Appenzell Innerrhoden,German,Rural,2,4,Low support
+3201,Häggenschwil,St. Gallen,German,Rural,2,4,Low support
+3202,Muolen,St. Gallen,German,Rural,2,4,Low support
+3203,St. Gallen,St. Gallen,German,Urban,1,1,High support
+3204,Wittenbach,St. Gallen,German,Urban,2,3,Medium support
+3211,Berg (SG),St. Gallen,German,Intermediate,2,3,Medium support
+3212,Eggersriet,St. Gallen,German,Rural,2,3,Medium support
+3213,Goldach,St. Gallen,German,Urban,2,3,Medium support
+3214,Mörschwil,St. Gallen,German,Intermediate,2,3,Medium support
+3215,Rorschach,St. Gallen,German,Urban,1,1,High support
+3216,Rorschacherberg,St. Gallen,German,Urban,2,3,Medium support
+3217,Steinach,St. Gallen,German,Urban,2,3,Medium support
+3218,Tübach,St. Gallen,German,Urban,2,3,Medium support
+3219,Untereggen,St. Gallen,German,Rural,2,3,Medium support
+3231,Au (SG),St. Gallen,German,Urban,2,3,Medium support
+3232,Balgach,St. Gallen,German,Urban,2,3,Medium support
+3233,Berneck,St. Gallen,German,Urban,2,3,Medium support
+3234,Diepoldsau,St. Gallen,German,Urban,2,3,Medium support
+3235,Rheineck,St. Gallen,German,Intermediate,2,3,Medium support
+3236,St. Margrethen,St. Gallen,German,Urban,2,3,Medium support
+3237,Thal,St. Gallen,German,Urban,2,3,Medium support
+3238,Widnau,St. Gallen,German,Urban,2,3,Medium support
+3251,Altstätten,St. Gallen,German,Urban,2,3,Medium support
+3252,Eichberg,St. Gallen,German,Rural,2,4,Low support
+3253,Marbach (SG),St. Gallen,German,Urban,2,3,Medium support
+3254,Oberriet (SG),St. Gallen,German,Intermediate,2,4,Low support
+3255,Rebstein,St. Gallen,German,Urban,2,3,Medium support
+3256,Rüthi (SG),St. Gallen,German,Rural,2,3,Medium support
+3271,Buchs (SG),St. Gallen,German,Urban,1,3,Medium support
+3272,Gams,St. Gallen,German,Intermediate,2,3,Medium support
+3273,Grabs,St. Gallen,German,Urban,2,3,Medium support
+3274,Sennwald,St. Gallen,German,Rural,2,3,Medium support
+3275,Sevelen,St. Gallen,German,Intermediate,2,3,Medium support
+3276,Wartau,St. Gallen,German,Rural,2,3,Medium support
+3291,Bad Ragaz,St. Gallen,German,Intermediate,1,3,Medium support
+3292,Flums,St. Gallen,German,Intermediate,2,4,Low support
+3293,Mels,St. Gallen,German,Urban,2,4,Low support
+3294,Pfäfers,St. Gallen,German,Rural,2,4,Low support
+3295,Quarten,St. Gallen,German,Rural,2,4,Low support
+3296,Sargans,St. Gallen,German,Urban,1,3,Medium support
+3297,Vilters-Wangs,St. Gallen,German,Urban,2,3,Medium support
+3298,Walenstadt,St. Gallen,German,Intermediate,1,3,Medium support
+3311,Amden,St. Gallen,German,Rural,2,3,Medium support
+3312,Benken (SG),St. Gallen,German,Rural,2,4,Low support
+3313,Kaltbrunn,St. Gallen,German,Urban,2,4,Low support
+3315,Schänis,St. Gallen,German,Intermediate,2,4,Low support
+3316,Weesen,St. Gallen,German,Intermediate,1,3,Medium support
+3338,Schmerikon,St. Gallen,German,Urban,1,3,Medium support
+3339,Uznach,St. Gallen,German,Urban,1,3,Medium support
+3340,Rapperswil-Jona,St. Gallen,German,Urban,1,1,High support
+3341,Gommiswald,St. Gallen,German,Rural,2,3,Medium support
+3342,Eschenbach (SG),St. Gallen,German,Intermediate,2,3,Medium support
+3352,Ebnat-Kappel,St. Gallen,German,Intermediate,2,3,Medium support
+3359,Wildhaus-Alt St. Johann,St. Gallen,German,Rural,2,4,Low support
+3360,Nesslau,St. Gallen,German,Rural,2,4,Low support
+3374,Lichtensteig,St. Gallen,German,Urban,1,3,Medium support
+3379,Wattwil,St. Gallen,German,Urban,2,3,Medium support
+3392,Kirchberg (SG),St. Gallen,German,Intermediate,2,4,Low support
+3393,Lütisburg,St. Gallen,German,Rural,2,4,Low support
+3394,Mosnang,St. Gallen,German,Rural,2,4,Low support
+3395,Bütschwil-Ganterschwil,St. Gallen,German,Intermediate,2,4,Low support
+3401,Degersheim,St. Gallen,German,Intermediate,1,3,Medium support
+3402,Flawil,St. Gallen,German,Intermediate,1,3,Medium support
+3405,Jonschwil,St. Gallen,German,Intermediate,2,3,Medium support
+3407,Oberuzwil,St. Gallen,German,Urban,2,3,Medium support
+3408,Uzwil,St. Gallen,German,Urban,2,3,Medium support
+3422,Niederbüren,St. Gallen,German,Rural,2,4,Low support
+3423,Niederhelfenschwil,St. Gallen,German,Rural,2,4,Low support
+3424,Oberbüren,St. Gallen,German,Urban,2,4,Low support
+3426,Zuzwil (SG),St. Gallen,German,Intermediate,2,3,Medium support
+3427,Wil (SG),St. Gallen,German,Urban,1,3,Medium support
+3441,Andwil (SG),St. Gallen,German,Intermediate,2,4,Low support
+3442,Gaiserwald,St. Gallen,German,Urban,2,3,Medium support
+3443,Gossau (SG),St. Gallen,German,Urban,2,3,Medium support
+3444,Waldkirch,St. Gallen,German,Intermediate,2,4,Low support
+3506,Vaz/Obervaz,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3513,Lantsch/Lenz,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3514,Schmitten (GR),Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3542,Albula/Alvra,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3543,Surses,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3544,Bergün Filisur,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3551,Brusio,Graubünden / Grigioni / Grischun,Italian,Rural,2,4,Low support
+3561,Poschiavo,Graubünden / Grigioni / Grischun,Italian,Intermediate,2,3,Medium support
+3572,Falera,Graubünden / Grigioni / Grischun,Romansh,Rural,2,3,Medium support
+3575,Laax,Graubünden / Grigioni / Grischun,German,Intermediate,2,3,Medium support
+3581,Sagogn,Graubünden / Grigioni / Grischun,Romansh,Rural,1,1,High support
+3582,Schluein,Graubünden / Grigioni / Grischun,Romansh,Rural,2,4,Low support
+3603,Vals,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3618,Lumnezia,Graubünden / Grigioni / Grischun,Romansh,Rural,2,4,Low support
+3619,Ilanz/Glion,Graubünden / Grigioni / Grischun,German,Intermediate,2,3,Medium support
+3633,Fürstenau,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3637,Rothenbrunnen,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3638,Scharans,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3640,Sils im Domleschg,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3661,Cazis,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3662,Flerden,Graubünden / Grigioni / Grischun,German,Rural,2,2,Mixed support
+3663,Masein,Graubünden / Grigioni / Grischun,German,Intermediate,1,1,High support
+3668,Thusis,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3669,Tschappina,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3670,Urmein,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3672,Safiental,Graubünden / Grigioni / Grischun,German,Rural,2,2,Mixed support
+3673,Domleschg,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3681,Avers,Graubünden / Grigioni / Grischun,German,Rural,2,2,Mixed support
+3695,Sufers,Graubünden / Grigioni / Grischun,German,Rural,1,2,Mixed support
+3701,Andeer,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3711,Rongellen,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3712,Zillis-Reischen,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3713,Ferrera,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3714,Rheinwald,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3721,Bonaduz,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3722,Domat/Ems,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3723,Rhäzüns,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3731,Felsberg,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3732,Flims,Graubünden / Grigioni / Grischun,German,Intermediate,1,1,High support
+3733,Tamins,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3734,Trin,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3746,Zernez,Graubünden / Grigioni / Grischun,Romansh,Rural,2,3,Medium support
+3752,Samnaun,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3762,Scuol,Graubünden / Grigioni / Grischun,Romansh,Intermediate,1,1,High support
+3764,Valsot,Graubünden / Grigioni / Grischun,Romansh,Rural,1,2,Mixed support
+3781,Bever,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3782,Celerina/Schlarigna,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3783,Madulain,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3784,Pontresina,Graubünden / Grigioni / Grischun,German,Intermediate,2,3,Medium support
+3785,La Punt Chamues-ch,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3786,Samedan,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3787,St. Moritz,Graubünden / Grigioni / Grischun,German,Urban,2,3,Medium support
+3788,S-chanf,Graubünden / Grigioni / Grischun,Romansh,Rural,2,3,Medium support
+3789,Sils im Engadin/Segl,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3790,Silvaplana,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3791,Zuoz,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3792,Bregaglia,Graubünden / Grigioni / Grischun,Italian,Rural,1,3,Medium support
+3804,Buseno,Graubünden / Grigioni / Grischun,Italian,Rural,2,4,Low support
+3805,Castaneda,Graubünden / Grigioni / Grischun,Italian,Rural,1,1,High support
+3808,Rossa,Graubünden / Grigioni / Grischun,Italian,Rural,2,2,Mixed support
+3810,Santa Maria in Calanca,Graubünden / Grigioni / Grischun,Italian,Rural,1,3,Medium support
+3821,Lostallo,Graubünden / Grigioni / Grischun,Italian,Rural,2,2,Mixed support
+3822,Mesocco,Graubünden / Grigioni / Grischun,Italian,Rural,1,3,Medium support
+3823,Soazza,Graubünden / Grigioni / Grischun,Italian,Rural,2,3,Medium support
+3831,Cama,Graubünden / Grigioni / Grischun,Italian,Rural,2,4,Low support
+3832,Grono,Graubünden / Grigioni / Grischun,Italian,Rural,1,2,Mixed support
+3834,Roveredo (GR),Graubünden / Grigioni / Grischun,Italian,Intermediate,1,2,Mixed support
+3835,San Vittore,Graubünden / Grigioni / Grischun,Italian,Intermediate,1,2,Mixed support
+3837,Calanca,Graubünden / Grigioni / Grischun,Italian,Rural,1,2,Mixed support
+3847,Val Müstair,Graubünden / Grigioni / Grischun,Romansh,Rural,2,3,Medium support
+3851,Davos,Graubünden / Grigioni / Grischun,German,Urban,1,3,Medium support
+3861,Fideris,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3862,Furna,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3863,Jenaz,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3871,Klosters,Graubünden / Grigioni / Grischun,German,Intermediate,2,3,Medium support
+3881,Conters im Prättigau,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3882,Küblis,Graubünden / Grigioni / Grischun,German,Rural,2,2,Mixed support
+3891,Luzein,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+3901,Chur,Graubünden / Grigioni / Grischun,German,Urban,1,1,High support
+3911,Churwalden,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3921,Arosa,Graubünden / Grigioni / Grischun,German,Intermediate,2,3,Medium support
+3945,Trimmis,Graubünden / Grigioni / Grischun,German,Intermediate,2,3,Medium support
+3946,Untervaz,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3947,Zizers,Graubünden / Grigioni / Grischun,German,Urban,1,3,Medium support
+3951,Fläsch,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3952,Jenins,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3953,Maienfeld,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3954,Malans,Graubünden / Grigioni / Grischun,German,Rural,1,1,High support
+3955,Landquart,Graubünden / Grigioni / Grischun,German,Urban,1,3,Medium support
+3961,Grüsch,Graubünden / Grigioni / Grischun,German,Rural,2,3,Medium support
+3962,Schiers,Graubünden / Grigioni / Grischun,German,Intermediate,1,3,Medium support
+3972,Seewis im Prättigau,Graubünden / Grigioni / Grischun,German,Rural,1,3,Medium support
+3981,Breil/Brigels,Graubünden / Grigioni / Grischun,Romansh,Rural,2,4,Low support
+3982,Disentis/Mustér,Graubünden / Grigioni / Grischun,Romansh,Rural,2,4,Low support
+3983,Medel (Lucmagn),Graubünden / Grigioni / Grischun,Romansh,Rural,2,4,Low support
+3985,Sumvitg,Graubünden / Grigioni / Grischun,Romansh,Rural,2,4,Low support
+3986,Tujetsch,Graubünden / Grigioni / Grischun,Romansh,Rural,2,3,Medium support
+3987,Trun,Graubünden / Grigioni / Grischun,Romansh,Rural,2,3,Medium support
+3988,Obersaxen Mundaun,Graubünden / Grigioni / Grischun,German,Rural,2,4,Low support
+4001,Aarau,Aargau,German,Urban,1,1,High support
+4002,Biberstein,Aargau,German,Intermediate,1,1,High support
+4003,Buchs (AG),Aargau,German,Urban,1,1,High support
+4004,Densbüren,Aargau,German,Rural,2,4,Low support
+4005,Erlinsbach (AG),Aargau,German,Urban,1,3,Medium support
+4006,Gränichen,Aargau,German,Urban,2,3,Medium support
+4007,Hirschthal,Aargau,German,Urban,2,3,Medium support
+4008,Küttigen,Aargau,German,Urban,1,1,High support
+4009,Muhen,Aargau,German,Urban,2,3,Medium support
+4010,Oberentfelden,Aargau,German,Urban,2,3,Medium support
+4012,Suhr,Aargau,German,Urban,1,1,High support
+4013,Unterentfelden,Aargau,German,Urban,1,3,Medium support
+4021,Baden,Aargau,German,Urban,1,1,High support
+4022,Bellikon,Aargau,German,Intermediate,2,3,Medium support
+4023,Bergdietikon,Aargau,German,Urban,2,3,Medium support
+4024,Birmenstorf (AG),Aargau,German,Intermediate,2,3,Medium support
+4026,Ennetbaden,Aargau,German,Urban,1,1,High support
+4027,Fislisbach,Aargau,German,Urban,2,3,Medium support
+4028,Freienwil,Aargau,German,Rural,1,1,High support
+4029,Gebenstorf,Aargau,German,Urban,1,3,Medium support
+4030,Killwangen,Aargau,German,Urban,2,3,Medium support
+4031,Künten,Aargau,German,Intermediate,2,3,Medium support
+4032,Mägenwil,Aargau,German,Intermediate,2,3,Medium support
+4033,Mellingen,Aargau,German,Intermediate,2,3,Medium support
+4034,Neuenhof,Aargau,German,Urban,2,3,Medium support
+4035,Niederrohrdorf,Aargau,German,Urban,1,3,Medium support
+4037,Oberrohrdorf,Aargau,German,Urban,2,3,Medium support
+4038,Obersiggenthal,Aargau,German,Urban,1,1,High support
+4039,Remetschwil,Aargau,German,Urban,2,3,Medium support
+4040,Spreitenbach,Aargau,German,Urban,1,3,Medium support
+4041,Stetten (AG),Aargau,German,Urban,2,3,Medium support
+4044,Untersiggenthal,Aargau,German,Urban,1,1,High support
+4045,Wettingen,Aargau,German,Urban,1,1,High support
+4046,Wohlenschwil,Aargau,German,Intermediate,1,3,Medium support
+4047,Würenlingen,Aargau,German,Intermediate,2,3,Medium support
+4048,Würenlos,Aargau,German,Urban,2,3,Medium support
+4049,Ehrendingen,Aargau,German,Intermediate,2,3,Medium support
+4061,Arni (AG),Aargau,German,Intermediate,1,3,Medium support
+4062,Berikon,Aargau,German,Urban,2,3,Medium support
+4063,Bremgarten (AG),Aargau,German,Urban,1,1,High support
+4064,Büttikon,Aargau,German,Intermediate,2,3,Medium support
+4065,Dottikon,Aargau,German,Intermediate,2,3,Medium support
+4066,Eggenwil,Aargau,German,Intermediate,2,3,Medium support
+4067,Fischbach-Göslikon,Aargau,German,Intermediate,2,4,Low support
+4068,Hägglingen,Aargau,German,Intermediate,2,3,Medium support
+4071,Jonen,Aargau,German,Intermediate,1,3,Medium support
+4072,Niederwil (AG),Aargau,German,Intermediate,2,3,Medium support
+4073,Oberlunkhofen,Aargau,German,Intermediate,1,3,Medium support
+4074,Oberwil-Lieli,Aargau,German,Intermediate,2,3,Medium support
+4075,Rudolfstetten-Friedlisberg,Aargau,German,Urban,1,3,Medium support
+4076,Sarmenstorf,Aargau,German,Rural,2,3,Medium support
+4077,Tägerig,Aargau,German,Intermediate,2,3,Medium support
+4078,Uezwil,Aargau,German,Rural,2,4,Low support
+4079,Unterlunkhofen,Aargau,German,Intermediate,2,3,Medium support
+4080,Villmergen,Aargau,German,Urban,2,3,Medium support
+4081,Widen,Aargau,German,Urban,2,3,Medium support
+4082,Wohlen (AG),Aargau,German,Urban,1,3,Medium support
+4083,Zufikon,Aargau,German,Urban,2,3,Medium support
+4084,Islisberg,Aargau,German,Rural,2,3,Medium support
+4091,Auenstein,Aargau,German,Intermediate,2,3,Medium support
+4092,Birr,Aargau,German,Intermediate,2,3,Medium support
+4093,Birrhard,Aargau,German,Rural,2,3,Medium support
+4095,Brugg,Aargau,German,Urban,1,1,High support
+4099,Habsburg,Aargau,German,Intermediate,2,3,Medium support
+4100,Hausen (AG),Aargau,German,Urban,2,3,Medium support
+4104,Lupfig,Aargau,German,Intermediate,2,3,Medium support
+4105,Mandach,Aargau,German,Rural,2,4,Low support
+4106,Mönthal,Aargau,German,Rural,2,4,Low support
+4107,Mülligen,Aargau,German,Intermediate,2,3,Medium support
+4110,Remigen,Aargau,German,Rural,2,3,Medium support
+4111,Riniken,Aargau,German,Intermediate,1,3,Medium support
+4112,Rüfenach,Aargau,German,Intermediate,2,3,Medium support
+4117,Thalheim (AG),Aargau,German,Rural,2,3,Medium support
+4120,Veltheim (AG),Aargau,German,Intermediate,2,3,Medium support
+4121,Villigen,Aargau,German,Intermediate,2,3,Medium support
+4123,Windisch,Aargau,German,Urban,1,1,High support
+4124,Bözberg,Aargau,German,Rural,2,3,Medium support
+4125,Schinznach,Aargau,German,Intermediate,2,3,Medium support
+4131,Beinwil am See,Aargau,German,Urban,1,3,Medium support
+4132,Birrwil,Aargau,German,Intermediate,2,3,Medium support
+4134,Dürrenäsch,Aargau,German,Rural,2,4,Low support
+4135,Gontenschwil,Aargau,German,Rural,2,4,Low support
+4136,Holziken,Aargau,German,Urban,2,4,Low support
+4137,Leimbach (AG),Aargau,German,Intermediate,2,4,Low support
+4138,Leutwil,Aargau,German,Rural,2,4,Low support
+4139,Menziken,Aargau,German,Urban,2,3,Medium support
+4140,Oberkulm,Aargau,German,Rural,2,4,Low support
+4141,Reinach (AG),Aargau,German,Urban,2,3,Medium support
+4142,Schlossrued,Aargau,German,Rural,2,4,Low support
+4143,Schmiedrued,Aargau,German,Rural,2,4,Low support
+4144,Schöftland,Aargau,German,Urban,2,3,Medium support
+4145,Teufenthal (AG),Aargau,German,Rural,2,3,Medium support
+4146,Unterkulm,Aargau,German,Rural,2,3,Medium support
+4147,Zetzwil,Aargau,German,Rural,2,4,Low support
+4161,Eiken,Aargau,German,Intermediate,2,3,Medium support
+4163,Frick,Aargau,German,Urban,2,3,Medium support
+4164,Gansingen,Aargau,German,Rural,2,3,Medium support
+4165,Gipf-Oberfrick,Aargau,German,Urban,1,3,Medium support
+4169,Kaisten,Aargau,German,Rural,2,3,Medium support
+4170,Laufenburg,Aargau,German,Rural,2,3,Medium support
+4172,Münchwilen (AG),Aargau,German,Urban,2,3,Medium support
+4173,Oberhof,Aargau,German,Rural,2,3,Medium support
+4175,Oeschgen,Aargau,German,Urban,2,3,Medium support
+4176,Schwaderloch,Aargau,German,Rural,2,4,Low support
+4177,Sisseln,Aargau,German,Intermediate,2,3,Medium support
+4181,Wittnau,Aargau,German,Rural,2,3,Medium support
+4182,Wölflinswil,Aargau,German,Rural,2,4,Low support
+4183,Zeihen,Aargau,German,Rural,2,3,Medium support
+4184,Mettauertal,Aargau,German,Rural,2,3,Medium support
+4191,Ammerswil,Aargau,German,Rural,1,3,Medium support
+4192,Boniswil,Aargau,German,Rural,1,3,Medium support
+4193,Brunegg,Aargau,German,Intermediate,2,4,Low support
+4194,Dintikon,Aargau,German,Intermediate,2,3,Medium support
+4195,Egliswil,Aargau,German,Rural,2,3,Medium support
+4196,Fahrwangen,Aargau,German,Rural,2,3,Medium support
+4197,Hallwil,Aargau,German,Rural,2,3,Medium support
+4198,Hendschiken,Aargau,German,Intermediate,2,3,Medium support
+4199,Holderbank (AG),Aargau,German,Urban,2,4,Low support
+4200,Hunzenschwil,Aargau,German,Intermediate,2,3,Medium support
+4201,Lenzburg,Aargau,German,Urban,1,1,High support
+4202,Meisterschwanden,Aargau,German,Rural,2,3,Medium support
+4203,Möriken-Wildegg,Aargau,German,Urban,2,3,Medium support
+4204,Niederlenz,Aargau,German,Urban,1,1,High support
+4205,Othmarsingen,Aargau,German,Intermediate,2,3,Medium support
+4206,Rupperswil,Aargau,German,Intermediate,2,3,Medium support
+4207,Schafisheim,Aargau,German,Intermediate,1,3,Medium support
+4208,Seengen,Aargau,German,Rural,2,3,Medium support
+4209,Seon,Aargau,German,Intermediate,2,3,Medium support
+4210,Staufen,Aargau,German,Urban,1,3,Medium support
+4221,Abtwil,Aargau,German,Rural,2,4,Low support
+4222,Aristau,Aargau,German,Rural,2,3,Medium support
+4223,Auw,Aargau,German,Intermediate,2,4,Low support
+4224,Beinwil (Freiamt),Aargau,German,Rural,2,4,Low support
+4226,Besenbüren,Aargau,German,Rural,2,3,Medium support
+4227,Bettwil,Aargau,German,Rural,2,4,Low support
+4228,Boswil,Aargau,German,Intermediate,2,4,Low support
+4229,Bünzen,Aargau,German,Intermediate,2,3,Medium support
+4230,Buttwil,Aargau,German,Rural,2,3,Medium support
+4231,Dietwil,Aargau,German,Rural,2,4,Low support
+4232,Geltwil,Aargau,German,Rural,2,4,Low support
+4233,Kallern,Aargau,German,Rural,2,4,Low support
+4234,Merenschwand,Aargau,German,Intermediate,2,3,Medium support
+4235,Mühlau,Aargau,German,Rural,2,4,Low support
+4236,Muri (AG),Aargau,German,Intermediate,1,3,Medium support
+4237,Oberrüti,Aargau,German,Rural,2,4,Low support
+4238,Rottenschwil,Aargau,German,Rural,2,3,Medium support
+4239,Sins,Aargau,German,Intermediate,2,4,Low support
+4240,Waltenschwil,Aargau,German,Intermediate,2,3,Medium support
+4251,Hellikon,Aargau,German,Rural,2,4,Low support
+4252,Kaiseraugst,Aargau,German,Urban,1,3,Medium support
+4253,Magden,Aargau,German,Intermediate,1,3,Medium support
+4254,Möhlin,Aargau,German,Urban,2,3,Medium support
+4255,Mumpf,Aargau,German,Urban,2,3,Medium support
+4256,Obermumpf,Aargau,German,Rural,2,3,Medium support
+4257,Olsberg,Aargau,German,Rural,1,3,Medium support
+4258,Rheinfelden,Aargau,German,Urban,1,1,High support
+4259,Schupfart,Aargau,German,Rural,2,4,Low support
+4260,Stein (AG),Aargau,German,Urban,2,3,Medium support
+4261,Wallbach,Aargau,German,Urban,2,3,Medium support
+4262,Wegenstetten,Aargau,German,Rural,2,3,Medium support
+4263,Zeiningen,Aargau,German,Intermediate,2,3,Medium support
+4264,Zuzgen,Aargau,German,Rural,2,3,Medium support
+4271,Aarburg,Aargau,German,Urban,1,3,Medium support
+4273,Bottenwil,Aargau,German,Rural,2,4,Low support
+4274,Brittnau,Aargau,German,Urban,2,3,Medium support
+4275,Kirchleerau,Aargau,German,Intermediate,2,4,Low support
+4276,Kölliken,Aargau,German,Intermediate,2,3,Medium support
+4277,Moosleerau,Aargau,German,Rural,2,4,Low support
+4279,Murgenthal,Aargau,German,Rural,2,4,Low support
+4280,Oftringen,Aargau,German,Urban,2,3,Medium support
+4281,Reitnau,Aargau,German,Rural,2,4,Low support
+4282,Rothrist,Aargau,German,Urban,2,3,Medium support
+4283,Safenwil,Aargau,German,Intermediate,2,3,Medium support
+4284,Staffelbach,Aargau,German,Rural,2,4,Low support
+4285,Strengelbach,Aargau,German,Urban,2,3,Medium support
+4286,Uerkheim,Aargau,German,Rural,2,4,Low support
+4287,Vordemwald,Aargau,German,Intermediate,2,3,Medium support
+4288,Wiliberg,Aargau,German,Rural,2,4,Low support
+4289,Zofingen,Aargau,German,Urban,1,1,High support
+4303,Böttstein,Aargau,German,Urban,2,4,Low support
+4304,Döttingen,Aargau,German,Urban,2,3,Medium support
+4305,Endingen,Aargau,German,Intermediate,2,3,Medium support
+4306,Fisibach,Aargau,German,Intermediate,2,4,Low support
+4307,Full-Reuenthal,Aargau,German,Rural,2,3,Medium support
+4309,Klingnau,Aargau,German,Urban,2,3,Medium support
+4310,Koblenz,Aargau,German,Intermediate,1,3,Medium support
+4311,Leibstadt,Aargau,German,Rural,2,4,Low support
+4312,Lengnau (AG),Aargau,German,Intermediate,2,3,Medium support
+4313,Leuggern,Aargau,German,Rural,2,4,Low support
+4314,Mellikon,Aargau,German,Rural,1,1,High support
+4318,Schneisingen,Aargau,German,Intermediate,2,3,Medium support
+4319,Siglistorf,Aargau,German,Rural,2,3,Medium support
+4320,Tegerfelden,Aargau,German,Rural,2,4,Low support
+4401,Arbon,Thurgau,German,Urban,1,3,Medium support
+4406,Dozwil,Thurgau,German,Intermediate,2,4,Low support
+4411,Egnach,Thurgau,German,Intermediate,2,3,Medium support
+4416,Hefenhofen,Thurgau,German,Intermediate,2,3,Medium support
+4421,Horn,Thurgau,German,Urban,2,3,Medium support
+4426,Kesswil,Thurgau,German,Intermediate,1,3,Medium support
+4431,Roggwil (TG),Thurgau,German,Urban,2,3,Medium support
+4436,Romanshorn,Thurgau,German,Urban,1,1,High support
+4441,Salmsach,Thurgau,German,Urban,1,2,Mixed support
+4446,Sommeri,Thurgau,German,Rural,2,4,Low support
+4451,Uttwil,Thurgau,German,Intermediate,2,3,Medium support
+4461,Amriswil,Thurgau,German,Urban,2,3,Medium support
+4471,Bischofszell,Thurgau,German,Intermediate,2,3,Medium support
+4476,Erlen,Thurgau,German,Rural,2,4,Low support
+4486,Hauptwil-Gottshaus,Thurgau,German,Rural,2,4,Low support
+4495,Hohentannen,Thurgau,German,Rural,2,4,Low support
+4501,Kradolf-Schönenberg,Thurgau,German,Rural,2,3,Medium support
+4506,Sulgen,Thurgau,German,Rural,2,4,Low support
+4511,Zihlschlacht-Sitterdorf,Thurgau,German,Rural,2,4,Low support
+4536,Basadingen-Schlattingen,Thurgau,German,Rural,2,3,Medium support
+4545,Diessenhofen,Thurgau,German,Rural,1,3,Medium support
+4546,Schlatt (TG),Thurgau,German,Rural,2,3,Medium support
+4551,Aadorf,Thurgau,German,Intermediate,2,3,Medium support
+4561,Felben-Wellhausen,Thurgau,German,Intermediate,2,3,Medium support
+4566,Frauenfeld,Thurgau,German,Urban,1,1,High support
+4571,Gachnang,Thurgau,German,Intermediate,2,3,Medium support
+4590,Hüttlingen,Thurgau,German,Rural,2,4,Low support
+4591,Matzingen,Thurgau,German,Intermediate,2,3,Medium support
+4601,Neunforn,Thurgau,German,Rural,2,3,Medium support
+4606,Stettfurt,Thurgau,German,Rural,2,3,Medium support
+4611,Thundorf,Thurgau,German,Rural,2,3,Medium support
+4616,Uesslingen-Buch,Thurgau,German,Rural,2,3,Medium support
+4621,Warth-Weiningen,Thurgau,German,Rural,2,3,Medium support
+4641,Altnau,Thurgau,German,Rural,1,3,Medium support
+4643,Bottighofen,Thurgau,German,Urban,1,1,High support
+4646,Ermatingen,Thurgau,German,Rural,1,3,Medium support
+4651,Gottlieben,Thurgau,German,Intermediate,1,1,High support
+4656,Güttingen,Thurgau,German,Intermediate,2,3,Medium support
+4666,Kemmental,Thurgau,German,Rural,2,4,Low support
+4671,Kreuzlingen,Thurgau,German,Urban,1,1,High support
+4681,Langrickenbach,Thurgau,German,Rural,2,4,Low support
+4683,Lengwil,Thurgau,German,Rural,2,3,Medium support
+4691,Münsterlingen,Thurgau,German,Rural,1,3,Medium support
+4696,Tägerwilen,Thurgau,German,Intermediate,1,3,Medium support
+4701,Wäldi,Thurgau,German,Rural,2,4,Low support
+4711,Affeltrangen,Thurgau,German,Rural,2,4,Low support
+4716,Bettwiesen,Thurgau,German,Rural,2,4,Low support
+4721,Bichelsee-Balterswil,Thurgau,German,Intermediate,2,3,Medium support
+4723,Braunau,Thurgau,German,Rural,2,4,Low support
+4724,Eschlikon,Thurgau,German,Intermediate,2,3,Medium support
+4726,Fischingen,Thurgau,German,Rural,2,4,Low support
+4741,Lommis,Thurgau,German,Rural,2,4,Low support
+4746,Münchwilen (TG),Thurgau,German,Urban,2,3,Medium support
+4751,Rickenbach (TG),Thurgau,German,Urban,2,3,Medium support
+4756,Schönholzerswilen,Thurgau,German,Rural,2,4,Low support
+4761,Sirnach,Thurgau,German,Urban,2,3,Medium support
+4776,Tobel-Tägerschen,Thurgau,German,Intermediate,2,4,Low support
+4781,Wängi,Thurgau,German,Intermediate,2,3,Medium support
+4786,Wilen (TG),Thurgau,German,Urban,2,3,Medium support
+4791,Wuppenau,Thurgau,German,Rural,2,3,Medium support
+4801,Berlingen,Thurgau,German,Rural,1,3,Medium support
+4806,Eschenz,Thurgau,German,Intermediate,2,3,Medium support
+4811,Herdern,Thurgau,German,Rural,2,3,Medium support
+4816,Homburg,Thurgau,German,Rural,2,4,Low support
+4821,Hüttwilen,Thurgau,German,Rural,2,3,Medium support
+4826,Mammern,Thurgau,German,Rural,2,3,Medium support
+4831,Müllheim,Thurgau,German,Intermediate,2,4,Low support
+4841,Pfyn,Thurgau,German,Rural,2,4,Low support
+4846,Raperswilen,Thurgau,German,Rural,2,4,Low support
+4851,Salenstein,Thurgau,German,Rural,2,3,Medium support
+4864,Steckborn,Thurgau,German,Rural,1,3,Medium support
+4871,Wagenhausen,Thurgau,German,Intermediate,2,3,Medium support
+4881,Amlikon-Bissegg,Thurgau,German,Rural,2,4,Low support
+4891,Berg (TG),Thurgau,German,Rural,2,4,Low support
+4901,Birwinken,Thurgau,German,Rural,2,3,Medium support
+4911,Bürglen (TG),Thurgau,German,Rural,2,4,Low support
+4921,Bussnang,Thurgau,German,Rural,2,4,Low support
+4941,Märstetten,Thurgau,German,Rural,2,3,Medium support
+4946,Weinfelden,Thurgau,German,Urban,1,3,Medium support
+4951,Wigoltingen,Thurgau,German,Rural,2,4,Low support
+5001,Arbedo-Castione,Ticino,Italian,Urban,1,2,Mixed support
+5002,Bellinzona,Ticino,Italian,Urban,1,1,High support
+5003,Cadenazzo,Ticino,Italian,Intermediate,2,3,Medium support
+5009,Isone,Ticino,Italian,Rural,2,4,Low support
+5010,Lumino,Ticino,Italian,Intermediate,1,1,High support
+5017,Sant'Antonino,Ticino,Italian,Intermediate,2,3,Medium support
+5048,Acquarossa,Ticino,Italian,Rural,2,3,Medium support
+5049,Blenio,Ticino,Italian,Rural,2,4,Low support
+5050,Serravalle,Ticino,Italian,Rural,2,3,Medium support
+5061,Airolo,Ticino,Italian,Rural,2,4,Low support
+5063,Bedretto,Ticino,Italian,Rural,2,4,Low support
+5071,Dalpe,Ticino,Italian,Rural,2,4,Low support
+5072,Faido,Ticino,Italian,Rural,2,2,Mixed support
+5073,Giornico,Ticino,Italian,Rural,2,2,Mixed support
+5076,Personico,Ticino,Italian,Rural,2,2,Mixed support
+5077,Pollegio,Ticino,Italian,Intermediate,1,1,High support
+5079,Quinto,Ticino,Italian,Rural,2,3,Medium support
+5091,Ascona,Ticino,Italian,Urban,1,3,Medium support
+5096,Brione sopra Minusio,Ticino,Italian,Urban,1,3,Medium support
+5097,Brissago,Ticino,Italian,Intermediate,2,3,Medium support
+5108,Gordola,Ticino,Italian,Urban,2,3,Medium support
+5112,Lavertezzo,Ticino,Italian,Urban,2,3,Medium support
+5113,Locarno,Ticino,Italian,Urban,1,1,High support
+5115,Losone,Ticino,Italian,Urban,1,1,High support
+5117,Mergoscia,Ticino,Italian,Rural,1,1,High support
+5118,Minusio,Ticino,Italian,Urban,1,1,High support
+5120,Muralto,Ticino,Italian,Urban,1,1,High support
+5121,Orselina,Ticino,Italian,Urban,1,1,High support
+5125,Ronco sopra Ascona,Ticino,Italian,Rural,1,1,High support
+5131,Tenero-Contra,Ticino,Italian,Urban,1,1,High support
+5136,Onsernone,Ticino,Italian,Rural,1,1,High support
+5138,Cugnasco-Gerra,Ticino,Italian,Urban,1,2,Mixed support
+5141,Agno,Ticino,Italian,Urban,1,1,High support
+5143,Aranno,Ticino,Italian,Rural,1,1,High support
+5144,Arogno,Ticino,Italian,Rural,1,1,High support
+5148,Bedano,Ticino,Italian,Urban,1,2,Mixed support
+5151,Bioggio,Ticino,Italian,Urban,1,3,Medium support
+5154,Bissone,Ticino,Italian,Intermediate,1,1,High support
+5160,Brusino Arsizio,Ticino,Italian,Rural,1,1,High support
+5161,Cademario,Ticino,Italian,Rural,1,1,High support
+5162,Cadempino,Ticino,Italian,Urban,1,3,Medium support
+5167,Canobbio,Ticino,Italian,Urban,1,3,Medium support
+5171,Caslano,Ticino,Italian,Intermediate,1,1,High support
+5176,Comano,Ticino,Italian,Urban,1,1,High support
+5180,Cureglia,Ticino,Italian,Urban,1,3,Medium support
+5186,Grancia,Ticino,Italian,Urban,2,3,Medium support
+5187,Gravesano,Ticino,Italian,Urban,2,3,Medium support
+5189,Lamone,Ticino,Italian,Urban,1,1,High support
+5192,Lugano,Ticino,Italian,Urban,1,1,High support
+5193,Magliaso,Ticino,Italian,Intermediate,1,1,High support
+5194,Manno,Ticino,Italian,Urban,1,3,Medium support
+5196,Massagno,Ticino,Italian,Urban,1,1,High support
+5198,Melide,Ticino,Italian,Intermediate,1,1,High support
+5199,Mezzovico-Vira,Ticino,Italian,Intermediate,2,3,Medium support
+5203,Morcote,Ticino,Italian,Rural,1,3,Medium support
+5205,Muzzano,Ticino,Italian,Urban,1,1,High support
+5206,Neggio,Ticino,Italian,Urban,1,2,Mixed support
+5208,Origlio,Ticino,Italian,Intermediate,1,1,High support
+5210,Paradiso,Ticino,Italian,Urban,1,1,High support
+5212,Ponte Capriasca,Ticino,Italian,Intermediate,1,1,High support
+5214,Porza,Ticino,Italian,Urban,1,3,Medium support
+5216,Pura,Ticino,Italian,Intermediate,1,1,High support
+5221,Savosa,Ticino,Italian,Urban,1,1,High support
+5225,Sorengo,Ticino,Italian,Urban,1,1,High support
+5226,Capriasca,Ticino,Italian,Intermediate,1,1,High support
+5227,Torricella-Taverne,Ticino,Italian,Urban,1,3,Medium support
+5230,Vernate,Ticino,Italian,Urban,1,1,High support
+5231,Vezia,Ticino,Italian,Urban,1,1,High support
+5233,Vico Morcote,Ticino,Italian,Rural,1,3,Medium support
+5236,Collina d'Oro,Ticino,Italian,Urban,2,3,Medium support
+5237,Alto Malcantone,Ticino,Italian,Rural,1,1,High support
+5238,Monteceneri,Ticino,Italian,Intermediate,2,3,Medium support
+5242,Balerna,Ticino,Italian,Urban,1,1,High support
+5249,Castel San Pietro,Ticino,Italian,Urban,1,2,Mixed support
+5250,Chiasso,Ticino,Italian,Urban,1,1,High support
+5251,Coldrerio,Ticino,Italian,Urban,1,1,High support
+5254,Mendrisio,Ticino,Italian,Urban,1,1,High support
+5257,Morbio Inferiore,Ticino,Italian,Urban,1,1,High support
+5260,Novazzano,Ticino,Italian,Urban,1,2,Mixed support
+5263,Riva San Vitale,Ticino,Italian,Intermediate,1,1,High support
+5266,Stabio,Ticino,Italian,Urban,1,1,High support
+5268,Vacallo,Ticino,Italian,Urban,1,1,High support
+5269,Breggia,Ticino,Italian,Intermediate,1,1,High support
+5281,Biasca,Ticino,Italian,Intermediate,1,2,Mixed support
+5287,Riviera,Ticino,Italian,Intermediate,2,3,Medium support
+5304,Bosco/Gurin,Ticino,Italian,Rural,2,4,Low support
+5307,Campo (Vallemaggia),Ticino,Italian,Rural,2,3,Medium support
+5309,Cerentino,Ticino,Italian,Rural,2,2,Mixed support
+5310,Cevio,Ticino,Italian,Rural,1,2,Mixed support
+5315,Linescio,Ticino,Italian,Rural,2,4,Low support
+5317,Maggia,Ticino,Italian,Rural,1,2,Mixed support
+5323,Lavizzara,Ticino,Italian,Rural,2,4,Low support
+5324,Avegno Gordevio,Ticino,Italian,Rural,1,1,High support
+5396,Terre di Pedemonte,Ticino,Italian,Intermediate,1,1,High support
+5397,Centovalli,Ticino,Italian,Intermediate,1,1,High support
+5398,Gambarogno,Ticino,Italian,Intermediate,1,1,High support
+5401,Aigle,Vaud,French,Urban,1,2,Mixed support
+5402,Bex,Vaud,French,Intermediate,1,1,High support
+5403,Chessel,Vaud,French,Intermediate,2,2,Mixed support
+5404,Corbeyrier,Vaud,French,Rural,1,2,Mixed support
+5405,Gryon,Vaud,French,Rural,1,2,Mixed support
+5406,Lavey-Morcles,Vaud,French,Intermediate,1,2,Mixed support
+5407,Leysin,Vaud,French,Intermediate,1,1,High support
+5408,Noville,Vaud,French,Urban,2,2,Mixed support
+5409,Ollon,Vaud,French,Intermediate,1,2,Mixed support
+5410,Ormont-Dessous,Vaud,French,Rural,2,2,Mixed support
+5411,Ormont-Dessus,Vaud,French,Rural,2,2,Mixed support
+5412,Rennaz,Vaud,French,Urban,1,2,Mixed support
+5413,Roche (VD),Vaud,French,Intermediate,2,2,Mixed support
+5414,Villeneuve (VD),Vaud,French,Urban,1,1,High support
+5415,Yvorne,Vaud,French,Rural,1,2,Mixed support
+5422,Aubonne,Vaud,French,Intermediate,1,1,High support
+5423,Ballens,Vaud,French,Rural,2,2,Mixed support
+5424,Berolle,Vaud,French,Rural,2,2,Mixed support
+5425,Bière,Vaud,French,Rural,2,2,Mixed support
+5426,Bougy-Villars,Vaud,French,Rural,1,1,High support
+5427,Féchy,Vaud,French,Rural,1,2,Mixed support
+5428,Gimel,Vaud,French,Intermediate,1,2,Mixed support
+5429,Longirod,Vaud,French,Rural,1,2,Mixed support
+5430,Marchissy,Vaud,French,Rural,2,2,Mixed support
+5431,Mollens (VD),Vaud,French,Rural,2,2,Mixed support
+5434,Saint-George,Vaud,French,Rural,1,1,High support
+5435,Saint-Livres,Vaud,French,Rural,1,2,Mixed support
+5436,Saint-Oyens,Vaud,French,Rural,2,2,Mixed support
+5437,Saubraz,Vaud,French,Intermediate,1,2,Mixed support
+5451,Avenches,Vaud,French,Rural,1,2,Mixed support
+5456,Cudrefin,Vaud,French,Rural,1,2,Mixed support
+5458,Faoug,Vaud,French,Rural,1,1,High support
+5464,Vully-les-Lacs,Vaud,French,Rural,1,2,Mixed support
+5471,Bettens,Vaud,French,Rural,2,2,Mixed support
+5472,Bournens,Vaud,French,Rural,2,3,Medium support
+5473,Boussens,Vaud,French,Rural,1,2,Mixed support
+5474,La Chaux (Cossonay),Vaud,French,Rural,1,2,Mixed support
+5475,Chavannes-le-Veyron,Vaud,French,Rural,2,2,Mixed support
+5476,Chevilly,Vaud,French,Rural,1,2,Mixed support
+5477,Cossonay,Vaud,French,Intermediate,1,2,Mixed support
+5479,Cuarnens,Vaud,French,Rural,2,4,Low support
+5480,Daillens,Vaud,French,Rural,1,2,Mixed support
+5481,Dizy,Vaud,French,Rural,1,2,Mixed support
+5482,Eclépens,Vaud,French,Intermediate,1,2,Mixed support
+5483,Ferreyres,Vaud,French,Rural,1,1,High support
+5484,Gollion,Vaud,French,Rural,1,2,Mixed support
+5485,Grancy,Vaud,French,Rural,1,2,Mixed support
+5486,L'Isle,Vaud,French,Rural,1,2,Mixed support
+5487,Lussery-Villars,Vaud,French,Rural,1,2,Mixed support
+5488,Mauraz,Vaud,French,Rural,1,2,Mixed support
+5489,Mex (VD),Vaud,French,Rural,2,2,Mixed support
+5490,Moiry,Vaud,French,Rural,1,1,High support
+5491,Mont-la-Ville,Vaud,French,Rural,1,2,Mixed support
+5492,Montricher,Vaud,French,Rural,2,2,Mixed support
+5493,Orny,Vaud,French,Rural,1,2,Mixed support
+5495,Penthalaz,Vaud,French,Intermediate,1,2,Mixed support
+5496,Penthaz,Vaud,French,Intermediate,1,2,Mixed support
+5497,Pompaples,Vaud,French,Rural,1,2,Mixed support
+5498,La Sarraz,Vaud,French,Intermediate,1,1,High support
+5499,Senarclens,Vaud,French,Rural,2,2,Mixed support
+5501,Sullens,Vaud,French,Rural,2,2,Mixed support
+5503,Vufflens-la-Ville,Vaud,French,Intermediate,1,1,High support
+5511,Assens,Vaud,French,Rural,2,2,Mixed support
+5512,Bercher,Vaud,French,Intermediate,1,2,Mixed support
+5514,Bottens,Vaud,French,Rural,2,2,Mixed support
+5515,Bretigny-sur-Morrens,Vaud,French,Intermediate,1,2,Mixed support
+5516,Cugy (VD),Vaud,French,Urban,1,1,High support
+5518,Echallens,Vaud,French,Intermediate,1,2,Mixed support
+5520,Essertines-sur-Yverdon,Vaud,French,Rural,1,2,Mixed support
+5521,Etagnières,Vaud,French,Intermediate,1,1,High support
+5522,Fey,Vaud,French,Rural,1,2,Mixed support
+5523,Froideville,Vaud,French,Intermediate,1,2,Mixed support
+5527,Morrens (VD),Vaud,French,Intermediate,1,1,High support
+5529,Oulens-sous-Echallens,Vaud,French,Rural,2,2,Mixed support
+5530,Pailly,Vaud,French,Rural,2,4,Low support
+5531,Penthéréaz,Vaud,French,Rural,1,2,Mixed support
+5533,Poliez-Pittet,Vaud,French,Rural,2,4,Low support
+5534,Rueyres,Vaud,French,Intermediate,2,2,Mixed support
+5535,Saint-Barthélemy (VD),Vaud,French,Rural,2,4,Low support
+5537,Villars-le-Terroir,Vaud,French,Intermediate,2,2,Mixed support
+5539,Vuarrens,Vaud,French,Rural,2,2,Mixed support
+5540,Montilliez,Vaud,French,Rural,2,2,Mixed support
+5541,Goumoëns,Vaud,French,Rural,2,2,Mixed support
+5551,Bonvillars,Vaud,French,Intermediate,1,2,Mixed support
+5552,Bullet,Vaud,French,Rural,2,2,Mixed support
+5553,Champagne,Vaud,French,Intermediate,1,2,Mixed support
+5554,Concise,Vaud,French,Rural,1,2,Mixed support
+5555,Corcelles-près-Concise,Vaud,French,Rural,1,2,Mixed support
+5556,Fiez,Vaud,French,Rural,1,1,High support
+5557,Fontaines-sur-Grandson,Vaud,French,Rural,1,2,Mixed support
+5559,Giez,Vaud,French,Rural,1,1,High support
+5560,Grandevent,Vaud,French,Rural,1,1,High support
+5561,Grandson,Vaud,French,Intermediate,1,1,High support
+5562,Mauborget,Vaud,French,Rural,1,2,Mixed support
+5563,Mutrux,Vaud,French,Rural,1,2,Mixed support
+5564,Novalles,Vaud,French,Rural,2,4,Low support
+5565,Onnens (VD),Vaud,French,Rural,1,1,High support
+5566,Provence,Vaud,French,Rural,1,2,Mixed support
+5568,Sainte-Croix,Vaud,French,Intermediate,1,2,Mixed support
+5571,Tévenon,Vaud,French,Rural,1,1,High support
+5581,Belmont-sur-Lausanne,Vaud,French,Urban,1,1,High support
+5582,Cheseaux-sur-Lausanne,Vaud,French,Intermediate,1,1,High support
+5583,Crissier,Vaud,French,Urban,1,1,High support
+5584,Epalinges,Vaud,French,Urban,1,1,High support
+5585,Jouxtens-Mézery,Vaud,French,Urban,1,1,High support
+5586,Lausanne,Vaud,French,Urban,1,1,High support
+5587,Le Mont-sur-Lausanne,Vaud,French,Urban,1,1,High support
+5588,Paudex,Vaud,French,Urban,1,1,High support
+5589,Prilly,Vaud,French,Urban,1,1,High support
+5590,Pully,Vaud,French,Urban,1,1,High support
+5591,Renens (VD),Vaud,French,Urban,1,1,High support
+5592,Romanel-sur-Lausanne,Vaud,French,Urban,1,2,Mixed support
+5601,Chexbres,Vaud,French,Intermediate,1,1,High support
+5604,Forel (Lavaux),Vaud,French,Rural,1,2,Mixed support
+5606,Lutry,Vaud,French,Urban,1,1,High support
+5607,Puidoux,Vaud,French,Intermediate,1,2,Mixed support
+5609,Rivaz,Vaud,French,Intermediate,1,1,High support
+5610,Saint-Saphorin (Lavaux),Vaud,French,Intermediate,1,1,High support
+5611,Savigny,Vaud,French,Rural,1,1,High support
+5613,Bourg-en-Lavaux,Vaud,French,Intermediate,1,1,High support
+5621,Aclens,Vaud,French,Intermediate,1,2,Mixed support
+5622,Bremblens,Vaud,French,Rural,1,2,Mixed support
+5623,Buchillon,Vaud,French,Intermediate,1,3,Medium support
+5624,Bussigny,Vaud,French,Urban,1,1,High support
+5627,Chavannes-près-Renens,Vaud,French,Urban,1,1,High support
+5628,Chigny,Vaud,French,Urban,1,1,High support
+5629,Clarmont,Vaud,French,Rural,1,2,Mixed support
+5631,Denens,Vaud,French,Intermediate,1,1,High support
+5632,Denges,Vaud,French,Urban,1,1,High support
+5633,Echandens,Vaud,French,Urban,1,2,Mixed support
+5634,Echichens,Vaud,French,Intermediate,1,2,Mixed support
+5635,Ecublens (VD),Vaud,French,Urban,1,1,High support
+5636,Etoy,Vaud,French,Intermediate,1,1,High support
+5637,Lavigny,Vaud,French,Intermediate,1,2,Mixed support
+5638,Lonay,Vaud,French,Urban,1,1,High support
+5639,Lully (VD),Vaud,French,Urban,1,1,High support
+5640,Lussy-sur-Morges,Vaud,French,Intermediate,1,1,High support
+5642,Morges,Vaud,French,Urban,1,1,High support
+5643,Préverenges,Vaud,French,Urban,1,1,High support
+5645,Romanel-sur-Morges,Vaud,French,Rural,2,2,Mixed support
+5646,Saint-Prex,Vaud,French,Intermediate,1,1,High support
+5648,Saint-Sulpice (VD),Vaud,French,Urban,1,1,High support
+5649,Tolochenaz,Vaud,French,Urban,1,1,High support
+5650,Vaux-sur-Morges,Vaud,French,Rural,1,1,High support
+5651,Villars-Sainte-Croix,Vaud,French,Urban,2,3,Medium support
+5652,Villars-sous-Yens,Vaud,French,Rural,1,2,Mixed support
+5653,Vufflens-le-Château,Vaud,French,Intermediate,1,2,Mixed support
+5654,Vullierens,Vaud,French,Rural,1,2,Mixed support
+5655,Yens,Vaud,French,Rural,1,2,Mixed support
+5661,Boulens,Vaud,French,Rural,1,2,Mixed support
+5663,Bussy-sur-Moudon,Vaud,French,Rural,2,4,Low support
+5665,Chavannes-sur-Moudon,Vaud,French,Rural,2,4,Low support
+5669,Curtilles,Vaud,French,Rural,1,2,Mixed support
+5671,Dompierre (VD),Vaud,French,Rural,2,2,Mixed support
+5673,Hermenches,Vaud,French,Rural,2,4,Low support
+5674,Lovatens,Vaud,French,Rural,1,2,Mixed support
+5675,Lucens,Vaud,French,Rural,1,2,Mixed support
+5678,Moudon,Vaud,French,Intermediate,1,2,Mixed support
+5680,Ogens,Vaud,French,Rural,1,2,Mixed support
+5683,Prévonloup,Vaud,French,Rural,2,2,Mixed support
+5684,Rossenges,Vaud,French,Rural,2,4,Low support
+5688,Syens,Vaud,French,Rural,2,3,Medium support
+5690,Villars-le-Comte,Vaud,French,Rural,2,4,Low support
+5692,Vucherens,Vaud,French,Rural,1,2,Mixed support
+5693,Montanaire,Vaud,French,Rural,2,2,Mixed support
+5701,Arnex-sur-Nyon,Vaud,French,Intermediate,1,2,Mixed support
+5702,Arzier-Le Muids,Vaud,French,Intermediate,1,1,High support
+5703,Bassins,Vaud,French,Intermediate,1,2,Mixed support
+5704,Begnins,Vaud,French,Intermediate,1,1,High support
+5705,Bogis-Bossey,Vaud,French,Urban,1,1,High support
+5706,Borex,Vaud,French,Intermediate,1,3,Medium support
+5707,Chavannes-de-Bogis,Vaud,French,Urban,1,3,Medium support
+5708,Chavannes-des-Bois,Vaud,French,Rural,1,1,High support
+5709,Chéserex,Vaud,French,Intermediate,1,1,High support
+5710,Coinsins,Vaud,French,Rural,1,1,High support
+5711,Commugny,Vaud,French,Urban,1,1,High support
+5712,Coppet,Vaud,French,Urban,1,1,High support
+5713,Crans (VD),Vaud,French,Intermediate,1,3,Medium support
+5714,Crassier,Vaud,French,Intermediate,1,1,High support
+5715,Duillier,Vaud,French,Rural,1,2,Mixed support
+5716,Eysins,Vaud,French,Urban,1,1,High support
+5717,Founex,Vaud,French,Urban,1,1,High support
+5718,Genolier,Vaud,French,Intermediate,1,1,High support
+5719,Gingins,Vaud,French,Intermediate,1,2,Mixed support
+5720,Givrins,Vaud,French,Intermediate,1,1,High support
+5721,Gland,Vaud,French,Urban,1,1,High support
+5722,Grens,Vaud,French,Intermediate,1,1,High support
+5723,Mies,Vaud,French,Urban,1,1,High support
+5724,Nyon,Vaud,French,Urban,1,1,High support
+5725,Prangins,Vaud,French,Urban,1,1,High support
+5726,La Rippe,Vaud,French,Rural,1,1,High support
+5727,Saint-Cergue,Vaud,French,Intermediate,1,1,High support
+5728,Signy-Avenex,Vaud,French,Intermediate,2,2,Mixed support
+5729,Tannay,Vaud,French,Urban,1,1,High support
+5730,Trélex,Vaud,French,Intermediate,1,1,High support
+5731,Le Vaud,Vaud,French,Intermediate,1,2,Mixed support
+5732,Vich,Vaud,French,Urban,1,1,High support
+5741,L'Abergement,Vaud,French,Rural,1,2,Mixed support
+5742,Agiez,Vaud,French,Rural,2,2,Mixed support
+5743,Arnex-sur-Orbe,Vaud,French,Rural,1,2,Mixed support
+5744,Ballaigues,Vaud,French,Rural,1,2,Mixed support
+5745,Baulmes,Vaud,French,Rural,1,1,High support
+5746,Bavois,Vaud,French,Rural,1,2,Mixed support
+5747,Bofflens,Vaud,French,Rural,2,2,Mixed support
+5748,Bretonnières,Vaud,French,Rural,1,2,Mixed support
+5749,Chavornay,Vaud,French,Intermediate,1,2,Mixed support
+5750,Les Clées,Vaud,French,Rural,1,2,Mixed support
+5752,Croy,Vaud,French,Rural,1,1,High support
+5754,Juriens,Vaud,French,Rural,2,2,Mixed support
+5755,Lignerolle,Vaud,French,Rural,1,2,Mixed support
+5756,Montcherand,Vaud,French,Rural,2,2,Mixed support
+5757,Orbe,Vaud,French,Intermediate,1,2,Mixed support
+5758,La Praz,Vaud,French,Rural,1,2,Mixed support
+5759,Premier,Vaud,French,Rural,1,2,Mixed support
+5760,Rances,Vaud,French,Rural,2,2,Mixed support
+5761,Romainmôtier-Envy,Vaud,French,Rural,1,1,High support
+5762,Sergey,Vaud,French,Rural,2,2,Mixed support
+5763,Valeyres-sous-Rances,Vaud,French,Rural,2,2,Mixed support
+5764,Vallorbe,Vaud,French,Intermediate,1,2,Mixed support
+5765,Vaulion,Vaud,French,Rural,2,2,Mixed support
+5766,Vuiteboeuf,Vaud,French,Rural,2,2,Mixed support
+5785,Corcelles-le-Jorat,Vaud,French,Rural,1,2,Mixed support
+5790,Maracon,Vaud,French,Rural,1,2,Mixed support
+5792,Montpreveyres,Vaud,French,Rural,1,1,High support
+5798,Ropraz,Vaud,French,Rural,1,2,Mixed support
+5799,Servion,Vaud,French,Rural,1,1,High support
+5803,Vulliens,Vaud,French,Rural,2,2,Mixed support
+5804,Jorat-Menthue,Vaud,French,Rural,2,2,Mixed support
+5805,Oron,Vaud,French,Intermediate,1,2,Mixed support
+5806,Jorat-Mézières,Vaud,French,Intermediate,1,2,Mixed support
+5812,Champtauroz,Vaud,French,Rural,1,2,Mixed support
+5813,Chevroux,Vaud,French,Rural,1,2,Mixed support
+5816,Corcelles-près-Payerne,Vaud,French,Urban,2,2,Mixed support
+5817,Grandcour,Vaud,French,Rural,2,2,Mixed support
+5819,Henniez,Vaud,French,Rural,2,4,Low support
+5821,Missy,Vaud,French,Rural,1,2,Mixed support
+5822,Payerne,Vaud,French,Urban,1,2,Mixed support
+5827,Trey,Vaud,French,Rural,2,2,Mixed support
+5828,Treytorrens (Payerne),Vaud,French,Rural,2,4,Low support
+5830,Villarzel,Vaud,French,Rural,1,2,Mixed support
+5831,Valbroye,Vaud,French,Rural,2,2,Mixed support
+5841,Château-d'Oex,Vaud,French,Intermediate,2,2,Mixed support
+5842,Rossinière,Vaud,French,Rural,2,2,Mixed support
+5843,Rougemont,Vaud,French,Rural,2,4,Low support
+5851,Allaman,Vaud,French,Intermediate,1,1,High support
+5852,Bursinel,Vaud,French,Intermediate,1,3,Medium support
+5853,Bursins,Vaud,French,Intermediate,1,2,Mixed support
+5854,Burtigny,Vaud,French,Rural,1,2,Mixed support
+5855,Dully,Vaud,French,Intermediate,1,2,Mixed support
+5856,Essertines-sur-Rolle,Vaud,French,Rural,1,2,Mixed support
+5857,Gilly,Vaud,French,Intermediate,1,2,Mixed support
+5858,Luins,Vaud,French,Intermediate,1,3,Medium support
+5859,Mont-sur-Rolle,Vaud,French,Intermediate,1,2,Mixed support
+5860,Perroy,Vaud,French,Intermediate,1,2,Mixed support
+5861,Rolle,Vaud,French,Intermediate,1,1,High support
+5862,Tartegnin,Vaud,French,Intermediate,2,2,Mixed support
+5863,Vinzel,Vaud,French,Intermediate,1,2,Mixed support
+5871,L'Abbaye,Vaud,French,Rural,1,2,Mixed support
+5872,Le Chenit,Vaud,French,Intermediate,1,2,Mixed support
+5873,Le Lieu,Vaud,French,Rural,1,1,High support
+5882,Chardonne,Vaud,French,Urban,1,1,High support
+5883,Corseaux,Vaud,French,Urban,1,1,High support
+5884,Corsier-sur-Vevey,Vaud,French,Urban,1,1,High support
+5885,Jongny,Vaud,French,Urban,1,1,High support
+5886,Montreux,Vaud,French,Urban,1,1,High support
+5889,La Tour-de-Peilz,Vaud,French,Urban,1,1,High support
+5890,Vevey,Vaud,French,Urban,1,1,High support
+5891,Veytaux,Vaud,French,Urban,1,1,High support
+5902,Belmont-sur-Yverdon,Vaud,French,Rural,2,2,Mixed support
+5903,Bioley-Magnoux,Vaud,French,Rural,2,4,Low support
+5904,Chamblon,Vaud,French,Intermediate,1,2,Mixed support
+5905,Champvent,Vaud,French,Rural,2,2,Mixed support
+5907,Chavannes-le-Chêne,Vaud,French,Rural,2,4,Low support
+5908,Chêne-Pâquier,Vaud,French,Rural,1,2,Mixed support
+5909,Cheseaux-Noréaz,Vaud,French,Urban,1,2,Mixed support
+5910,Cronay,Vaud,French,Rural,1,2,Mixed support
+5911,Cuarny,Vaud,French,Rural,2,4,Low support
+5912,Démoret,Vaud,French,Rural,2,2,Mixed support
+5913,Donneloye,Vaud,French,Rural,2,2,Mixed support
+5914,Ependes (VD),Vaud,French,Rural,2,2,Mixed support
+5919,Mathod,Vaud,French,Rural,1,2,Mixed support
+5921,Molondin,Vaud,French,Rural,2,2,Mixed support
+5922,Montagny-près-Yverdon,Vaud,French,Urban,1,2,Mixed support
+5923,Oppens,Vaud,French,Rural,1,1,High support
+5924,Orges,Vaud,French,Rural,1,2,Mixed support
+5925,Orzens,Vaud,French,Rural,1,2,Mixed support
+5926,Pomy,Vaud,French,Rural,1,2,Mixed support
+5928,Rovray,Vaud,French,Rural,2,4,Low support
+5929,Suchy,Vaud,French,Rural,2,2,Mixed support
+5930,Suscévaz,Vaud,French,Rural,2,2,Mixed support
+5931,Treycovagnes,Vaud,French,Intermediate,1,2,Mixed support
+5932,Ursins,Vaud,French,Rural,2,4,Low support
+5933,Valeyres-sous-Montagny,Vaud,French,Urban,1,2,Mixed support
+5934,Valeyres-sous-Ursins,Vaud,French,Rural,1,2,Mixed support
+5935,Villars-Epeney,Vaud,French,Rural,2,2,Mixed support
+5937,Vugelles-La Mothe,Vaud,French,Rural,2,2,Mixed support
+5938,Yverdon-les-Bains,Vaud,French,Urban,1,1,High support
+5939,Yvonand,Vaud,French,Intermediate,1,2,Mixed support
+6002,Brig-Glis,Valais / Wallis,German,Urban,2,3,Medium support
+6004,Eggerberg,Valais / Wallis,German,Intermediate,2,4,Low support
+6007,Naters,Valais / Wallis,German,Urban,2,4,Low support
+6008,Ried-Brig,Valais / Wallis,German,Intermediate,2,4,Low support
+6009,Simplon,Valais / Wallis,German,Rural,2,4,Low support
+6010,Termen,Valais / Wallis,German,Intermediate,2,4,Low support
+6011,Zwischbergen,Valais / Wallis,German,Rural,2,4,Low support
+6021,Ardon,Valais / Wallis,French,Urban,2,2,Mixed support
+6022,Chamoson,Valais / Wallis,French,Intermediate,2,4,Low support
+6023,Conthey,Valais / Wallis,French,Urban,2,4,Low support
+6024,Nendaz,Valais / Wallis,French,Intermediate,2,4,Low support
+6025,Vétroz,Valais / Wallis,French,Urban,2,4,Low support
+6032,Bourg-Saint-Pierre,Valais / Wallis,French,Rural,2,4,Low support
+6033,Liddes,Valais / Wallis,French,Rural,2,4,Low support
+6034,Orsières,Valais / Wallis,French,Rural,2,4,Low support
+6035,Sembrancher,Valais / Wallis,French,Rural,2,4,Low support
+6052,Bellwald,Valais / Wallis,German,Rural,2,4,Low support
+6054,Binn,Valais / Wallis,German,Rural,2,4,Low support
+6056,Ernen,Valais / Wallis,German,Rural,2,3,Medium support
+6057,Fiesch,Valais / Wallis,German,Rural,2,3,Medium support
+6058,Fieschertal,Valais / Wallis,German,Rural,2,4,Low support
+6061,Lax,Valais / Wallis,German,Rural,2,3,Medium support
+6076,Obergoms,Valais / Wallis,German,Rural,2,4,Low support
+6077,Goms,Valais / Wallis,German,Rural,2,4,Low support
+6082,Ayent,Valais / Wallis,French,Intermediate,1,2,Mixed support
+6083,Evolène,Valais / Wallis,French,Rural,2,4,Low support
+6084,Hérémence,Valais / Wallis,French,Rural,2,4,Low support
+6087,Saint-Martin (VS),Valais / Wallis,French,Rural,2,4,Low support
+6089,Vex,Valais / Wallis,French,Rural,2,4,Low support
+6090,Mont-Noble,Valais / Wallis,French,Rural,1,2,Mixed support
+6101,Agarn,Valais / Wallis,German,Rural,2,4,Low support
+6102,Albinen,Valais / Wallis,German,Rural,2,3,Medium support
+6104,Ergisch,Valais / Wallis,German,Rural,2,4,Low support
+6109,Inden,Valais / Wallis,German,Rural,2,3,Medium support
+6110,Leuk,Valais / Wallis,German,Intermediate,2,4,Low support
+6111,Leukerbad,Valais / Wallis,German,Intermediate,2,4,Low support
+6112,Oberems,Valais / Wallis,German,Rural,2,3,Medium support
+6113,Salgesch,Valais / Wallis,German,Intermediate,2,4,Low support
+6116,Varen,Valais / Wallis,German,Rural,2,4,Low support
+6117,Guttet-Feschel,Valais / Wallis,German,Rural,2,4,Low support
+6118,Gampel-Bratsch,Valais / Wallis,German,Intermediate,2,4,Low support
+6119,Turtmann-Unterems,Valais / Wallis,German,Rural,2,4,Low support
+6131,Bovernier,Valais / Wallis,French,Rural,2,4,Low support
+6133,Fully,Valais / Wallis,French,Intermediate,2,2,Mixed support
+6134,Isérables,Valais / Wallis,French,Rural,2,4,Low support
+6135,Leytron,Valais / Wallis,French,Intermediate,2,4,Low support
+6136,Martigny,Valais / Wallis,French,Urban,1,2,Mixed support
+6137,Martigny-Combe,Valais / Wallis,French,Urban,2,2,Mixed support
+6139,Riddes,Valais / Wallis,French,Intermediate,2,4,Low support
+6140,Saillon,Valais / Wallis,French,Intermediate,2,2,Mixed support
+6141,Saxon,Valais / Wallis,French,Intermediate,2,2,Mixed support
+6142,Trient,Valais / Wallis,French,Rural,1,2,Mixed support
+6151,Champéry,Valais / Wallis,French,Rural,2,4,Low support
+6152,Collombey-Muraz,Valais / Wallis,French,Urban,2,2,Mixed support
+6153,Monthey,Valais / Wallis,French,Urban,1,2,Mixed support
+6154,Port-Valais,Valais / Wallis,French,Rural,2,2,Mixed support
+6155,Saint-Gingolph,Valais / Wallis,French,Rural,2,2,Mixed support
+6156,Troistorrents,Valais / Wallis,French,Urban,2,4,Low support
+6157,Val-d'Illiez,Valais / Wallis,French,Rural,2,4,Low support
+6158,Vionnaz,Valais / Wallis,French,Intermediate,2,4,Low support
+6159,Vouvry,Valais / Wallis,French,Intermediate,2,2,Mixed support
+6172,Bister,Valais / Wallis,German,Rural,1,1,High support
+6173,Bitsch,Valais / Wallis,German,Intermediate,2,3,Medium support
+6177,Grengiols,Valais / Wallis,German,Rural,2,4,Low support
+6181,Riederalp,Valais / Wallis,German,Rural,2,2,Mixed support
+6191,Ausserberg,Valais / Wallis,German,Rural,2,4,Low support
+6192,Blatten,Valais / Wallis,German,Rural,2,4,Low support
+6193,Bürchen,Valais / Wallis,German,Rural,2,4,Low support
+6194,Eischoll,Valais / Wallis,German,Rural,2,4,Low support
+6195,Ferden,Valais / Wallis,German,Rural,2,4,Low support
+6197,Kippel,Valais / Wallis,German,Rural,2,4,Low support
+6198,Niedergesteln,Valais / Wallis,German,Intermediate,2,4,Low support
+6199,Raron,Valais / Wallis,German,Intermediate,2,4,Low support
+6201,Unterbäch,Valais / Wallis,German,Rural,2,4,Low support
+6202,Wiler (Lötschen),Valais / Wallis,German,Rural,2,4,Low support
+6203,Mörel-Filet,Valais / Wallis,German,Rural,2,3,Medium support
+6204,Steg-Hohtenn,Valais / Wallis,German,Intermediate,2,4,Low support
+6205,Bettmeralp,Valais / Wallis,German,Rural,2,4,Low support
+6211,Collonges,Valais / Wallis,French,Rural,2,2,Mixed support
+6212,Dorénaz,Valais / Wallis,French,Rural,2,4,Low support
+6213,Evionnaz,Valais / Wallis,French,Rural,2,2,Mixed support
+6214,Finhaut,Valais / Wallis,French,Rural,1,2,Mixed support
+6215,Massongex,Valais / Wallis,French,Intermediate,2,4,Low support
+6217,Saint-Maurice,Valais / Wallis,French,Intermediate,1,2,Mixed support
+6218,Salvan,Valais / Wallis,French,Rural,1,2,Mixed support
+6219,Vernayaz,Valais / Wallis,French,Intermediate,2,2,Mixed support
+6220,Vérossaz,Valais / Wallis,French,Rural,2,2,Mixed support
+6232,Chalais,Valais / Wallis,French,Intermediate,2,2,Mixed support
+6235,Chippis,Valais / Wallis,French,Urban,1,2,Mixed support
+6238,Grône,Valais / Wallis,French,Intermediate,2,4,Low support
+6239,Icogne,Valais / Wallis,French,Rural,1,2,Mixed support
+6240,Lens,Valais / Wallis,French,Rural,2,2,Mixed support
+6246,Saint-Léonard,Valais / Wallis,French,Intermediate,2,4,Low support
+6248,Sierre,Valais / Wallis,French,Urban,1,2,Mixed support
+6252,Anniviers,Valais / Wallis,French,Rural,2,2,Mixed support
+6253,Crans-Montana,Valais / Wallis,French,Urban,2,3,Medium support
+6261,Arbaz,Valais / Wallis,French,Intermediate,1,2,Mixed support
+6263,Grimisuat,Valais / Wallis,French,Urban,1,2,Mixed support
+6265,Savièse,Valais / Wallis,French,Urban,2,4,Low support
+6266,Sion,Valais / Wallis,French,Urban,1,2,Mixed support
+6267,Veysonnaz,Valais / Wallis,French,Intermediate,1,2,Mixed support
+6281,Baltschieder,Valais / Wallis,German,Urban,2,4,Low support
+6282,Eisten,Valais / Wallis,German,Rural,2,4,Low support
+6283,Embd,Valais / Wallis,German,Rural,2,4,Low support
+6285,Grächen,Valais / Wallis,German,Rural,2,4,Low support
+6286,Lalden,Valais / Wallis,German,Urban,2,4,Low support
+6287,Randa,Valais / Wallis,German,Rural,2,4,Low support
+6288,Saas-Almagell,Valais / Wallis,German,Rural,2,4,Low support
+6289,Saas-Balen,Valais / Wallis,German,Rural,2,4,Low support
+6290,Saas-Fee,Valais / Wallis,German,Intermediate,2,4,Low support
+6291,Saas-Grund,Valais / Wallis,German,Rural,2,4,Low support
+6292,St. Niklaus,Valais / Wallis,German,Rural,2,4,Low support
+6293,Stalden (VS),Valais / Wallis,German,Rural,2,4,Low support
+6294,Staldenried,Valais / Wallis,German,Rural,2,4,Low support
+6295,Täsch,Valais / Wallis,German,Rural,2,4,Low support
+6296,Törbel,Valais / Wallis,German,Rural,2,4,Low support
+6297,Visp,Valais / Wallis,German,Urban,2,4,Low support
+6298,Visperterminen,Valais / Wallis,German,Rural,2,4,Low support
+6299,Zeneggen,Valais / Wallis,German,Rural,1,1,High support
+6300,Zermatt,Valais / Wallis,German,Urban,2,3,Medium support
+6404,Boudry,Neuchâtel,French,Urban,1,1,High support
+6408,Cortaillod,Neuchâtel,French,Urban,1,1,High support
+6413,Rochefort,Neuchâtel,French,Rural,1,1,High support
+6416,Milvignes,Neuchâtel,French,Intermediate,1,1,High support
+6417,La Grande Béroche,Neuchâtel,French,Intermediate,1,1,High support
+6421,La Chaux-de-Fonds,Neuchâtel,French,Urban,1,1,High support
+6422,Les Planchettes,Neuchâtel,French,Rural,1,2,Mixed support
+6423,La Sagne,Neuchâtel,French,Rural,1,2,Mixed support
+6432,La Brévine,Neuchâtel,French,Rural,2,4,Low support
+6433,Brot-Plamboz,Neuchâtel,French,Rural,2,4,Low support
+6434,Le Cerneux-Péquignot,Neuchâtel,French,Rural,2,4,Low support
+6435,La Chaux-du-Milieu,Neuchâtel,French,Rural,1,2,Mixed support
+6436,Le Locle,Neuchâtel,French,Urban,1,1,High support
+6437,Les Ponts-de-Martel,Neuchâtel,French,Rural,2,2,Mixed support
+6451,Cornaux,Neuchâtel,French,Intermediate,1,2,Mixed support
+6452,Cressier (NE),Neuchâtel,French,Intermediate,1,2,Mixed support
+6455,Le Landeron,Neuchâtel,French,Intermediate,1,1,High support
+6456,Lignières,Neuchâtel,French,Rural,1,2,Mixed support
+6458,Neuchâtel,Neuchâtel,French,Urban,1,1,High support
+6487,Val-de-Ruz,Neuchâtel,French,Intermediate,1,2,Mixed support
+6504,La Côte-aux-Fées,Neuchâtel,French,Rural,2,4,Low support
+6511,Les Verrières,Neuchâtel,French,Rural,2,4,Low support
+6512,Val-de-Travers,Neuchâtel,French,Intermediate,1,2,Mixed support
+6601,Aire-la-Ville,Genève,French,Intermediate,1,1,High support
+6602,Anières,Genève,French,Urban,1,1,High support
+6603,Avully,Genève,French,Rural,1,1,High support
+6604,Avusy,Genève,French,Rural,1,1,High support
+6605,Bardonnex,Genève,French,Intermediate,1,1,High support
+6606,Bellevue,Genève,French,Urban,1,1,High support
+6607,Bernex,Genève,French,Urban,1,1,High support
+6608,Carouge (GE),Genève,French,Urban,1,1,High support
+6609,Cartigny,Genève,French,Rural,1,1,High support
+6610,Céligny,Genève,French,Intermediate,1,1,High support
+6611,Chancy,Genève,French,Intermediate,1,1,High support
+6612,Chêne-Bougeries,Genève,French,Urban,1,1,High support
+6613,Chêne-Bourg,Genève,French,Urban,1,1,High support
+6614,Choulex,Genève,French,Intermediate,1,1,High support
+6615,Collex-Bossy,Genève,French,Intermediate,1,1,High support
+6616,Collonge-Bellerive,Genève,French,Urban,1,1,High support
+6617,Cologny,Genève,French,Urban,1,3,Medium support
+6618,Confignon,Genève,French,Urban,1,1,High support
+6619,Corsier (GE),Genève,French,Urban,1,1,High support
+6620,Dardagny,Genève,French,Rural,1,1,High support
+6621,Genève,Genève,French,Urban,1,1,High support
+6622,Genthod,Genève,French,Urban,1,1,High support
+6623,Le Grand-Saconnex,Genève,French,Urban,1,1,High support
+6624,Gy,Genève,French,Intermediate,1,1,High support
+6625,Hermance,Genève,French,Intermediate,1,1,High support
+6626,Jussy,Genève,French,Rural,1,2,Mixed support
+6627,Laconnex,Genève,French,Rural,1,1,High support
+6628,Lancy,Genève,French,Urban,1,1,High support
+6629,Meinier,Genève,French,Urban,1,1,High support
+6630,Meyrin,Genève,French,Urban,1,1,High support
+6631,Onex,Genève,French,Urban,1,1,High support
+6632,Perly-Certoux,Genève,French,Urban,1,1,High support
+6633,Plan-les-Ouates,Genève,French,Urban,1,1,High support
+6634,Pregny-Chambésy,Genève,French,Urban,1,1,High support
+6635,Presinge,Genève,French,Rural,1,1,High support
+6636,Puplinge,Genève,French,Urban,1,1,High support
+6637,Russin,Genève,French,Rural,1,1,High support
+6638,Satigny,Genève,French,Intermediate,1,1,High support
+6639,Soral,Genève,French,Rural,1,1,High support
+6640,Thônex,Genève,French,Urban,1,1,High support
+6641,Troinex,Genève,French,Urban,1,1,High support
+6642,Vandoeuvres,Genève,French,Urban,1,3,Medium support
+6643,Vernier,Genève,French,Urban,1,1,High support
+6644,Versoix,Genève,French,Urban,1,1,High support
+6645,Veyrier,Genève,French,Urban,1,1,High support
+6702,Boécourt,Jura,French,Rural,1,2,Mixed support
+6703,Bourrignon,Jura,French,Rural,2,2,Mixed support
+6704,Châtillon (JU),Jura,French,Rural,1,2,Mixed support
+6706,Courchapoix,Jura,French,Rural,1,2,Mixed support
+6708,Courrendlin,Jura,French,Intermediate,1,2,Mixed support
+6709,Courroux,Jura,French,Urban,1,2,Mixed support
+6710,Courtételle,Jura,French,Intermediate,1,2,Mixed support
+6711,Delémont,Jura,French,Urban,1,1,High support
+6712,Develier,Jura,French,Rural,1,2,Mixed support
+6713,Ederswiler,Jura,German,Rural,2,4,Low support
+6715,Mervelier,Jura,French,Rural,1,1,High support
+6716,Mettembert,Jura,French,Rural,1,2,Mixed support
+6718,Movelier,Jura,French,Rural,1,3,Medium support
+6719,Pleigne,Jura,French,Rural,2,2,Mixed support
+6721,Rossemaison,Jura,French,Urban,1,2,Mixed support
+6722,Saulcy,Jura,French,Rural,2,2,Mixed support
+6724,Soyhières,Jura,French,Rural,1,2,Mixed support
+6729,Haute-Sorne,Jura,French,Intermediate,1,2,Mixed support
+6730,Val Terbi,Jura,French,Intermediate,1,2,Mixed support
+6741,Le Bémont (JU),Jura,French,Rural,2,2,Mixed support
+6742,Les Bois,Jura,French,Rural,1,2,Mixed support
+6743,Les Breuleux,Jura,French,Rural,1,2,Mixed support
+6745,Les Enfers,Jura,French,Rural,1,1,High support
+6748,Les Genevez (JU),Jura,French,Rural,1,2,Mixed support
+6750,Lajoux (JU),Jura,French,Rural,1,1,High support
+6751,Montfaucon,Jura,French,Rural,1,2,Mixed support
+6753,Muriaux,Jura,French,Rural,1,2,Mixed support
+6754,Le Noirmont,Jura,French,Intermediate,1,2,Mixed support
+6757,Saignelégier,Jura,French,Intermediate,1,2,Mixed support
+6758,Saint-Brais,Jura,French,Rural,1,2,Mixed support
+6759,Soubey,Jura,French,Rural,1,2,Mixed support
+6771,Alle,Jura,French,Rural,2,2,Mixed support
+6774,Boncourt,Jura,French,Rural,2,2,Mixed support
+6778,Bure,Jura,French,Rural,2,2,Mixed support
+6781,Coeuve,Jura,French,Rural,1,2,Mixed support
+6782,Cornol,Jura,French,Rural,1,2,Mixed support
+6783,Courchavon,Jura,French,Rural,2,4,Low support
+6784,Courgenay,Jura,French,Rural,1,2,Mixed support
+6785,Courtedoux,Jura,French,Rural,1,2,Mixed support
+6789,Fahy,Jura,French,Rural,2,2,Mixed support
+6790,Fontenais,Jura,French,Urban,1,1,High support
+6792,Grandfontaine,Jura,French,Rural,2,2,Mixed support
+6800,Porrentruy,Jura,French,Urban,1,1,High support
+6806,Vendlincourt,Jura,French,Rural,2,2,Mixed support
+6807,Basse-Allaine,Jura,French,Rural,2,2,Mixed support
+6808,Clos du Doubs,Jura,French,Rural,1,2,Mixed support
+6809,Haute-Ajoie,Jura,French,Rural,1,2,Mixed support
+6810,La Baroche,Jura,French,Rural,1,2,Mixed support

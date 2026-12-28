@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SQLite database (created by notebooks/06_database.ipynb)
+db/swiss_votes.db
